@@ -1,0 +1,54 @@
+name: Actualizar EPG desde iptv-org
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # Todos los días a las 06:00 UTC (00:00 en Costa Rica)
+  workflow_dispatch: # Permite ejecución manual desde la pestaña Actions
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Permite hacer commit y push de epg.xml
+
+    steps:
+      - name: Clonar mi repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Clonar e instalar iptv-org/epg
+        run: |
+          git clone --depth 1 -b master https://github.com/iptv-org/epg.git /tmp/iptv-epg
+          cd /tmp/iptv-epg
+          npm install
+
+      - name: Descargar EPG personalizado
+        run: |
+          cd /tmp/iptv-epg
+          npm run grab -- \
+            --channels="${GITHUB_WORKSPACE}/channels.xml" \
+            --output="${GITHUB_WORKSPACE}/epg.xml" \
+            --days=3 \
+            --maxConnections=2 \
+            --delay=500 \
+            --timeout=30000
+
+      - name: Verificar y publicar epg.xml
+        run: |
+          if [ ! -s "${GITHUB_WORKSPACE}/epg.xml" ]; then
+            echo "Error: epg.xml no se generó o está vacío."
+            exit 1
+          fi
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add epg.xml
+          if ! git diff --staged --quiet; then
+            git commit -m "Actualización automática EPG [skip ci]"
+            git push origin HEAD
+          else
+            echo "No hay cambios en epg.xml."
+          fi
