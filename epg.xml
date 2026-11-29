@@ -7,273 +7,346 @@
 <channel id="ExtraTV42.cr@SD"><display-name>Canal Extra TV 42 de Costa Rica</display-name><icon src="https://i.imgur.com/jjTodXj.png"/></channel>
 <channel id="FUTV.cr@SD"><display-name>Canal FUTV</display-name><icon src="https://premium.futvcr.com/assets/img/logo-premium.png"/></channel>
 <channel id="TigoSports.cr@SD"><display-name>Canal Tigo Sports (Costa Rica)</display-name><icon src="https://i.imgur.com/UrsLSRs.png"/></channel>
-<programme start="20261129050000 +0000" stop="20261129080000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
-<programme start="20261129080000 +0000" stop="20261129110000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
-<programme start="20261129110000 +0000" stop="20261129140000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
-<programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
-<programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="Canal4.cr@SD"><title lang="es">Amor de madre</title></programme>
-<programme start="20261129153000 +0000" stop="20261129160000 +0000" channel="Canal4.cr@SD"><title lang="es">Salud y algo más</title></programme>
-<programme start="20261129160000 +0000" stop="20261129200000 +0000" channel="Canal4.cr@SD"><title lang="es">Vencer el Miedo</title></programme>
-<programme start="20261129200000 +0000" stop="20261129230000 +0000" channel="Canal4.cr@SD"><title lang="es">Survivor</title></programme>
-<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Canal4.cr@SD"><title lang="es">La CQ</title></programme>
-<programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="Canal4.cr@SD"><title lang="es">Amores que Matan</title></programme>
-<programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="Canal4.cr@SD"><title lang="es">Aguila roja</title></programme>
-<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="Canal4.cr@SD"><title lang="es">Crossing lines</title></programme>
-<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Canal4.cr@SD"><title lang="es">Raices</title></programme>
-<programme start="20261130040000 +0000" stop="20261130050000 +0000" channel="Canal4.cr@SD"><title lang="es">El Barco</title></programme>
-<programme start="20261129043000 +0000" stop="20261129060000 +0000" channel="Canal6.cr@SD"><title lang="es">Cine Repretel</title></programme>
-<programme start="20261129060000 +0000" stop="20261129073000 +0000" channel="Canal6.cr@SD"><title lang="es">Cine Repretel</title></programme>
-<programme start="20261129073000 +0000" stop="20261129090000 +0000" channel="Canal6.cr@SD"><title lang="es">Cine Repretel</title></programme>
-<programme start="20261129090000 +0000" stop="20261129110000 +0000" channel="Canal6.cr@SD"><title lang="es">Rookie blue</title></programme>
-<programme start="20261129110000 +0000" stop="20261129114500 +0000" channel="Canal6.cr@SD"><title lang="es">Highlander, El Inmortal</title></programme>
-<programme start="20261129114500 +0000" stop="20261129123000 +0000" channel="Canal6.cr@SD"><title lang="es">Fear Factor</title></programme>
-<programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="Canal6.cr@SD"><title lang="es">Guinness records</title></programme>
-<programme start="20261129130000 +0000" stop="20261129140000 +0000" channel="Canal6.cr@SD"><title lang="es">Comisario Rex</title></programme>
-<programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="Canal6.cr@SD"><title lang="es">Scorpion</title></programme>
-<programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="Canal6.cr@SD"><title lang="es">Wipeout</title></programme>
-<programme start="20261129160000 +0000" stop="20261129170000 +0000" channel="Canal6.cr@SD"><title lang="es">NCIS: New Orleans</title><desc lang="es">NCIS: New Orleans es el equipo que se encarga de las investigaciones criminales relacionados con personal militar en esta ciudad conocida por su música.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/ncis_new_orleans.jpg</image></programme>
-<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="Canal6.cr@SD"><title lang="es">American ninja warrior</title></programme>
-<programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="Canal6.cr@SD"><title lang="es">NCIS: Los Ángeles</title><desc lang="es">Un equipo altamente entrenado y con lo último en tecnología se encarga de detener delincuentes peligrosos y elusivos que representan una amenaza al país.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/ncis_los_angeles.jpg</image></programme>
-<programme start="20261129200000 +0000" stop="20261129220000 +0000" channel="Canal6.cr@SD"><title lang="es">Cine Repretel</title></programme>
-<programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="Canal6.cr@SD"><title lang="es">Hudson &amp; Rex</title></programme>
-<programme start="20261129230000 +0000" stop="20261129233000 +0000" channel="Canal6.cr@SD"><title lang="es">Deportes Repretel</title></programme>
-<programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261130003000 +0000" stop="20261130013000 +0000" channel="Canal6.cr@SD"><title lang="es">La historia completa</title></programme>
-<programme start="20261130013000 +0000" stop="20261130023000 +0000" channel="Canal6.cr@SD"><title lang="es">Gigantes con Don Francisco</title></programme>
-<programme start="20261130023000 +0000" stop="20261130050000 +0000" channel="Canal6.cr@SD"><title lang="es">La Mascara</title></programme>
-<programme start="20261130050000 +0000" stop="20261130060000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
-<programme start="20261130060000 +0000" stop="20261130064500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
-<programme start="20261130064500 +0000" stop="20261130080000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujeres al Límite</title></programme>
-<programme start="20261130080000 +0000" stop="20261130091500 +0000" channel="Canal6.cr@SD"><title lang="es">Secretos al desnudo</title></programme>
-<programme start="20261130091500 +0000" stop="20261130100000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
-<programme start="20261130100000 +0000" stop="20261130105000 +0000" channel="Canal6.cr@SD"><title lang="es">Legado de Amor</title></programme>
-<programme start="20261130105000 +0000" stop="20261130130000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261130130000 +0000" stop="20261130160000 +0000" channel="Canal6.cr@SD"><title lang="es">Giros</title></programme>
-<programme start="20261130160000 +0000" stop="20261130165500 +0000" channel="Canal6.cr@SD"><title lang="es">Dos mujeres, un camino</title></programme>
-<programme start="20261130165500 +0000" stop="20261130190000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Canal6.cr@SD"><title lang="es">Amor de familia</title></programme>
-<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
-<programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="Canal6.cr@SD"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261130220000 +0000" stop="20261130235500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
-<programme start="20261130235500 +0000" stop="20261201010000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261201010000 +0000" stop="20261201020000 +0000" channel="Canal6.cr@SD"><title lang="es">Fruto prohíbido</title></programme>
-<programme start="20261201020000 +0000" stop="20261201030000 +0000" channel="Canal6.cr@SD"><title lang="es">Todo por mi familia</title></programme>
-<programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261201040000 +0000" stop="20261201050000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
-<programme start="20261201050000 +0000" stop="20261201060000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
-<programme start="20261201060000 +0000" stop="20261201064500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
-<programme start="20261201064500 +0000" stop="20261201080000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujeres al Límite</title></programme>
-<programme start="20261201080000 +0000" stop="20261201091500 +0000" channel="Canal6.cr@SD"><title lang="es">Secretos al desnudo</title></programme>
-<programme start="20261201091500 +0000" stop="20261201100000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
-<programme start="20261201100000 +0000" stop="20261201105000 +0000" channel="Canal6.cr@SD"><title lang="es">Legado de Amor</title></programme>
-<programme start="20261201105000 +0000" stop="20261201130000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261201130000 +0000" stop="20261201160000 +0000" channel="Canal6.cr@SD"><title lang="es">Giros</title></programme>
-<programme start="20261201160000 +0000" stop="20261201165500 +0000" channel="Canal6.cr@SD"><title lang="es">Dos mujeres, un camino</title></programme>
-<programme start="20261201165500 +0000" stop="20261201190000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="Canal6.cr@SD"><title lang="es">Amor de familia</title></programme>
-<programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
-<programme start="20261201210000 +0000" stop="20261201220000 +0000" channel="Canal6.cr@SD"><title lang="es">Caso Cerrado</title></programme>
-<programme start="20261201220000 +0000" stop="20261201235500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
-<programme start="20261201235500 +0000" stop="20261202010000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="Canal6.cr@SD"><title lang="es">Fruto prohíbido</title></programme>
-<programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="Canal6.cr@SD"><title lang="es">Todo por mi familia</title></programme>
-<programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
-<programme start="20261202040000 +0000" stop="20261202050000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
-<programme start="20261129050000 +0000" stop="20261129063000 +0000" channel="Canal8.cr@SD"><title lang="es">Programación México</title></programme>
-<programme start="20261129063000 +0000" stop="20261129073000 +0000" channel="Canal8.cr@SD"><title lang="es">La caliente</title></programme>
-<programme start="20261129073000 +0000" stop="20261129080000 +0000" channel="Canal8.cr@SD"><title lang="es">Éxitos del 8</title></programme>
-<programme start="20261129080000 +0000" stop="20261129090000 +0000" channel="Canal8.cr@SD"><title lang="es">TD Internacional</title></programme>
-<programme start="20261129090000 +0000" stop="20261129100000 +0000" channel="Canal8.cr@SD"><title lang="es">Mundo Bésame</title></programme>
-<programme start="20261129100000 +0000" stop="20261129110000 +0000" channel="Canal8.cr@SD"><title lang="es">Éxitos del 8</title></programme>
-<programme start="20261129110000 +0000" stop="20261129120000 +0000" channel="Canal8.cr@SD"><title lang="es">Éxitos del 8</title></programme>
-<programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
-<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="Canal8.cr@SD"><title lang="es">Luz y vida</title></programme>
-<programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
-<programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="Canal8.cr@SD"><title lang="es">Luz y esperanza</title></programme>
-<programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
-<programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="Canal8.cr@SD"><title lang="es">Elián</title></programme>
-<programme start="20261129153000 +0000" stop="20261129163000 +0000" channel="Canal8.cr@SD"><title lang="es">Santa Misa</title></programme>
-<programme start="20261129163000 +0000" stop="20261129170000 +0000" channel="Canal8.cr@SD"><title lang="es">Música cristiana</title></programme>
-<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
-<programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="Canal8.cr@SD"><title lang="es">La caliente</title></programme>
-<programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="Canal8.cr@SD"><title lang="es">Homenaje</title></programme>
-<programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Canal8.cr@SD"><title lang="es">Inaudito Revelaciones</title></programme>
-<programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="Canal8.cr@SD"><title lang="es">Mundo Bésame</title></programme>
-<programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
-<programme start="20261129230000 +0000" stop="20261130010000 +0000" channel="Canal8.cr@SD"><title lang="es">Iluminación museo de los niños</title></programme>
-<programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="Canal8.cr@SD"><title lang="es">Sin pasaporte</title></programme>
-<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="Canal8.cr@SD"><title lang="es">Un mundo sexual</title></programme>
-<programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="Canal8.cr@SD"><title lang="es">Venciendo la crisis</title></programme>
-<programme start="20261130033000 +0000" stop="20261130043000 +0000" channel="Canal8.cr@SD"><title lang="es">A cachete</title></programme>
-<programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Canal8.cr@SD"><title lang="es">El Curubito</title></programme>
-<programme start="20261130050000 +0000" stop="20261130060000 +0000" channel="Canal8.cr@SD"><title lang="es">El Curubito</title></programme>
-<programme start="20261130060000 +0000" stop="20261130080000 +0000" channel="Canal8.cr@SD"><title lang="es">SNSerio</title></programme>
-<programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="Canal8.cr@SD"><title lang="es">Mundo Bésame</title></programme>
-<programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="Canal8.cr@SD"><title lang="es">La caliente</title></programme>
-<programme start="20261130100000 +0000" stop="20261130110000 +0000" channel="Canal8.cr@SD"><title lang="es">Inaudito Revelaciones</title></programme>
-<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="Canal8.cr@SD"><title lang="es">Mi casa es su casa</title></programme>
-<programme start="20261130120000 +0000" stop="20261130123000 +0000" channel="Canal8.cr@SD"><title lang="es">Problemas y soluciones</title></programme>
-<programme start="20261130123000 +0000" stop="20261130130000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
-<programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="Canal8.cr@SD"><title lang="es">Homenaje</title></programme>
-<programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="Canal8.cr@SD"><title lang="es">Alerta 8</title></programme>
-<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="Canal8.cr@SD"><title lang="es">Telediario internacional</title></programme>
-<programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="Canal8.cr@SD"><title lang="es">Inaudito Revelaciones</title></programme>
-<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="Canal8.cr@SD"><title lang="es">Homenaje</title></programme>
-<programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="Canal8.cr@SD"><title lang="es">Telediario en directo</title></programme>
-<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Canal8.cr@SD"><title lang="es">Telediario internacional</title></programme>
-<programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="Canal8.cr@SD"><title lang="es">Tocando al corazón</title></programme>
-<programme start="20261130220000 +0000" stop="20261130230000 +0000" channel="Canal8.cr@SD"><title lang="es">Mi casa es su casa</title></programme>
-<programme start="20261129050000 +0000" stop="20261129060000 +0000" channel="Canal11.cr@SD"><title lang="es">Stand Parados</title></programme>
-<programme start="20261129060000 +0000" stop="20261129061500 +0000" channel="Canal11.cr@SD"><title lang="es">La hora pico</title></programme>
-<programme start="20261129061500 +0000" stop="20261129070000 +0000" channel="Canal11.cr@SD"><title lang="es">La hora pico</title></programme>
-<programme start="20261129070000 +0000" stop="20261129073000 +0000" channel="Canal11.cr@SD"><title lang="es">Héroes del norte</title></programme>
-<programme start="20261129073000 +0000" stop="20261129080000 +0000" channel="Canal11.cr@SD"><title lang="es">Cero en conducta</title></programme>
-<programme start="20261129080000 +0000" stop="20261129093000 +0000" channel="Canal11.cr@SD"><title lang="es">Cuatro contra el crimen</title></programme>
-<programme start="20261129093000 +0000" stop="20261129094500 +0000" channel="Canal11.cr@SD"><title lang="es">Noticiero Univisión</title></programme>
-<programme start="20261129094500 +0000" stop="20261129100000 +0000" channel="Canal11.cr@SD"><title lang="es">Casados con Hijos</title></programme>
-<programme start="20261129100000 +0000" stop="20261129110000 +0000" channel="Canal11.cr@SD"><title lang="es">Lo mejor de Las historias</title></programme>
-<programme start="20261129110000 +0000" stop="20261129120000 +0000" channel="Canal11.cr@SD"><title lang="es">Reino Animal</title></programme>
-<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="Canal11.cr@SD"><title lang="es">Vic, el vikingo</title></programme>
-<programme start="20261129123000 +0000" stop="20261129124500 +0000" channel="Canal11.cr@SD"><title lang="es">Los padrinos mágicos</title></programme>
-<programme start="20261129124500 +0000" stop="20261129130000 +0000" channel="Canal11.cr@SD"><title lang="es">Pequeñas aventureras</title></programme>
-<programme start="20261129130000 +0000" stop="20261129140000 +0000" channel="Canal11.cr@SD"><title lang="es">Plaza Sésamo</title></programme>
-<programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="Canal11.cr@SD"><title lang="es">Dino Ranch</title></programme>
-<programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="Canal11.cr@SD"><title lang="es">Heidi</title></programme>
-<programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="Canal11.cr@SD"><title lang="es">El chavo animado</title></programme>
-<programme start="20261129153000 +0000" stop="20261129163000 +0000" channel="Canal11.cr@SD"><title lang="es">Beyblade Burst</title></programme>
-<programme start="20261129163000 +0000" stop="20261129173000 +0000" channel="Canal11.cr@SD"><title lang="es">Desafío Súper Humanos</title></programme>
-<programme start="20261129173000 +0000" stop="20261129190000 +0000" channel="Canal11.cr@SD"><title lang="es">Cinco en la carcel</title></programme>
-<programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="Canal11.cr@SD"><title lang="es">Cronicas</title></programme>
-<programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="Canal11.cr@SD"><title lang="es">El Príncipe del Barrio</title></programme>
-<programme start="20261129203000 +0000" stop="20261129210000 +0000" channel="Canal11.cr@SD"><title lang="es">Tal para cual</title></programme>
-<programme start="20261129210000 +0000" stop="20261129213000 +0000" channel="Canal11.cr@SD"><title lang="es">La parodia</title></programme>
-<programme start="20261129213000 +0000" stop="20261129230000 +0000" channel="Canal11.cr@SD"><title lang="es">Hazme reir y serás millonario</title></programme>
-<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Canal11.cr@SD"><title lang="es">Santa Misa desde la Basílica de Los Ángeles</title></programme>
-<programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="Canal11.cr@SD"><title lang="es">Una familia de 10</title></programme>
-<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="Canal11.cr@SD"><title lang="es">Relatos Macabrones</title></programme>
-<programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="Canal11.cr@SD"><title lang="es">Faisy nights</title></programme>
-<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="Canal11.cr@SD"><title lang="es">Lo mejor de Las historias</title></programme>
-<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Canal11.cr@SD"><title lang="es">Más noche</title></programme>
-<programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="Canal11.cr@SD"><title lang="es">Noticiero Univisión</title></programme>
-<programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Canal11.cr@SD"><title lang="es">Renta Congelada</title></programme>
-<programme start="20261130050000 +0000" stop="20261130054500 +0000" channel="Canal11.cr@SD"><title lang="es">Montse &amp; Joe</title></programme>
-<programme start="20261130054500 +0000" stop="20261130064500 +0000" channel="Canal11.cr@SD"><title lang="es">Miembros al aire</title></programme>
-<programme start="20261130064500 +0000" stop="20261130074500 +0000" channel="Canal11.cr@SD"><title lang="es">Netas divinas</title></programme>
-<programme start="20261130074500 +0000" stop="20261130090000 +0000" channel="Canal11.cr@SD"><title lang="es">Laura sin censura</title></programme>
-<programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="Canal11.cr@SD"><title lang="es">El Gordo y la Flaca</title></programme>
-<programme start="20261130100000 +0000" stop="20261130110000 +0000" channel="Canal11.cr@SD"><title lang="es">Las historias</title></programme>
-<programme start="20261130110000 +0000" stop="20261130140000 +0000" channel="Canal11.cr@SD"><title lang="es">Despierta América</title></programme>
-<programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="Canal11.cr@SD"><title lang="es">120 minutos</title></programme>
-<programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="Canal11.cr@SD"><title lang="es">La Cocina de</title></programme>
-<programme start="20261130163000 +0000" stop="20261130173000 +0000" channel="Canal11.cr@SD"><title lang="es">Confesiones</title></programme>
-<programme start="20261130173000 +0000" stop="20261130183000 +0000" channel="Canal11.cr@SD"><title lang="es">Cuando los ángeles caen</title></programme>
-<programme start="20261130183000 +0000" stop="20261130190000 +0000" channel="Canal11.cr@SD"><title lang="es">Noticiero Univisión - Edición digital</title></programme>
-<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Canal11.cr@SD"><title lang="es">El Gordo y la Flaca</title></programme>
-<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Canal11.cr@SD"><title lang="es">El Chapulín Colorado</title><desc lang="es">Una serie creada por Roberto Gómez Bolaños que relata las aventuras de un Superhéroe, reconocido por su Chipote Chillón y sus divertidas frases.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chapulin_colorado.jpg</image></programme>
-<programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="Canal11.cr@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
-<programme start="20261130220000 +0000" stop="20261130230000 +0000" channel="Canal11.cr@SD"><title lang="es">La mujer biónica</title></programme>
-<programme start="20261129050000 +0000" stop="20261129063000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Ciencia y Tecnología</title></programme>
-<programme start="20261129063000 +0000" stop="20261129083000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
-<programme start="20261129083000 +0000" stop="20261129100000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Curubito</title></programme>
-<programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">La lista de Erick</title></programme>
-<programme start="20261129103000 +0000" stop="20261129120000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Ciencia y Tecnología</title></programme>
-<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
-<programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
-<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Super libro</title></programme>
-<programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Super libro</title></programme>
-<programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Equilibrio</title></programme>
-<programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
-<programme start="20261129153000 +0000" stop="20261129160000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">La lista de Erick</title></programme>
-<programme start="20261129160000 +0000" stop="20261129163000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Fuerza latina</title></programme>
-<programme start="20261129163000 +0000" stop="20261129170000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Visión futuro</title></programme>
-<programme start="20261129170000 +0000" stop="20261129173000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">¡Aquí estoy!</title></programme>
-<programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">¡Escápate!</title></programme>
-<programme start="20261129180000 +0000" stop="20261129183000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">RPM</title></programme>
-<programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Enlaces</title></programme>
-<programme start="20261129190000 +0000" stop="20261129193000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">E Gamer</title></programme>
-<programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
-<programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Especial - Llego la hora</title></programme>
-<programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Resumen - Acción 360</title></programme>
-<programme start="20261129220000 +0000" stop="20261129233000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">El Curubito</title></programme>
-<programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Resumen - Mesa de análisis</title></programme>
-<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">¡Aquí estoy!</title></programme>
-<programme start="20261130010000 +0000" stop="20261130013000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Radiografía del crimen</title></programme>
-<programme start="20261130013000 +0000" stop="20261130020000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">RPM</title></programme>
-<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">El bien y el mal</title></programme>
-<programme start="20261130030000 +0000" stop="20261130050000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
-<programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
-<programme start="20261130053000 +0000" stop="20261130060000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
-<programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">A confirmar</title></programme>
-<programme start="20261130070000 +0000" stop="20261130083000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Ciencia y Tecnología</title></programme>
-<programme start="20261130083000 +0000" stop="20261130090000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
-<programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
-<programme start="20261130093000 +0000" stop="20261130100000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">La lista de Erick</title></programme>
-<programme start="20261130100000 +0000" stop="20261130130000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Desde buena mañana</title></programme>
-<programme start="20261130130000 +0000" stop="20261130150000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
-<programme start="20261130150000 +0000" stop="20261130170000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">En contexto</title></programme>
-<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Mesa de Análisis</title></programme>
-<programme start="20261130180000 +0000" stop="20261130183000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Visión futuro</title></programme>
-<programme start="20261130183000 +0000" stop="20261130190000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">RPM</title></programme>
-<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Equilibrio</title></programme>
-<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Tiempo extra</title></programme>
-<programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
-<programme start="20261129050000 +0000" stop="20261129070000 +0000" channel="FUTV.cr@SD"><title lang="es">Dep. Saprissa vs. Inter San Carlos</title></programme>
-<programme start="20261129070000 +0000" stop="20261129090000 +0000" channel="FUTV.cr@SD"><title lang="es">CS Herediano vs. Escorpiones</title></programme>
-<programme start="20261129090000 +0000" stop="20261129100000 +0000" channel="FUTV.cr@SD"><title lang="es">A Fondo</title></programme>
-<programme start="20261129100000 +0000" stop="20261129120000 +0000" channel="FUTV.cr@SD"><title lang="es">Saprissa vs. Inter San Carlos</title><image>https://imagenes.gatotv.com/categorias/deportes/miniatura/saprissa_vs_inter_san_carlos.png</image></programme>
-<programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="FUTV.cr@SD"><title lang="es">A Fondo</title></programme>
-<programme start="20261129130000 +0000" stop="20261129131500 +0000" channel="FUTV.cr@SD"><title lang="es">Cápsulas</title></programme>
-<programme start="20261129131500 +0000" stop="20261129134500 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV Gaming TV</title></programme>
-<programme start="20261129134500 +0000" stop="20261129144500 +0000" channel="FUTV.cr@SD"><title lang="es">Futbol TV y mas</title></programme>
-<programme start="20261129144500 +0000" stop="20261129170000 +0000" channel="FUTV.cr@SD"><title lang="es">Cartaginés vs. Sporting</title></programme>
-<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="FUTV.cr@SD"><title lang="es">Fútbol amp</title></programme>
-<programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="FUTV.cr@SD"><title lang="es">A Fondo</title></programme>
-<programme start="20261129190000 +0000" stop="20261129193000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV Gaming TV</title></programme>
-<programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="FUTV.cr@SD"><title lang="es">360 futsal</title></programme>
-<programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="FUTV.cr@SD"><title lang="es">Acercándonos</title></programme>
-<programme start="20261129203000 +0000" stop="20261129204500 +0000" channel="FUTV.cr@SD"><title lang="es">360 futsal</title></programme>
-<programme start="20261129204500 +0000" stop="20261129230000 +0000" channel="FUTV.cr@SD"><title lang="es">Grecia vs. Sarchí</title></programme>
-<programme start="20261129230000 +0000" stop="20261130010000 +0000" channel="FUTV.cr@SD"><title lang="es">CS Cartaginés vs. Pérez Zeledón</title></programme>
-<programme start="20261130010000 +0000" stop="20261130030000 +0000" channel="FUTV.cr@SD"><title lang="es">Tiempo final</title></programme>
-<programme start="20261130030000 +0000" stop="20261130050000 +0000" channel="FUTV.cr@SD"><title lang="es">Dep. Saprissa vs. Inter San Carlos</title></programme>
-<programme start="20261130050000 +0000" stop="20261130070000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
-<programme start="20261130070000 +0000" stop="20261130090000 +0000" channel="FUTV.cr@SD"><title lang="es">Tiempo final</title></programme>
-<programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="FUTV.cr@SD"><title lang="es">Futbol TV y mas</title></programme>
-<programme start="20261130100000 +0000" stop="20261130140000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
-<programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="FUTV.cr@SD"><title lang="es">Tiempo final</title></programme>
-<programme start="20261130160000 +0000" stop="20261130180000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
-<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="FUTV.cr@SD"><title lang="es">Fútbol en 60</title></programme>
-<programme start="20261130190000 +0000" stop="20261130230000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
-<programme start="20261129050000 +0000" stop="20261129070000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine medianoche</title></programme>
+<channel id="golden_costa_rica"><display-name>Canal Golden (Costa Rica)</display-name></channel>
+<channel id="history_costa_rica"><display-name>Canal History (Costa Rica)</display-name></channel>
+<programme start="20261129030000 +0000" stop="20261129060000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
+<programme start="20261129060000 +0000" stop="20261129090000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
+<programme start="20261129090000 +0000" stop="20261129120000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
+<programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="Canal4.cr@SD"><title lang="es">Fuera del aire</title></programme>
+<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="Canal4.cr@SD"><title lang="es">Amor de madre</title></programme>
+<programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="Canal4.cr@SD"><title lang="es">Salud y algo más</title></programme>
+<programme start="20261129140000 +0000" stop="20261129180000 +0000" channel="Canal4.cr@SD"><title lang="es">Vencer el Miedo</title></programme>
+<programme start="20261129180000 +0000" stop="20261129210000 +0000" channel="Canal4.cr@SD"><title lang="es">Survivor</title></programme>
+<programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="Canal4.cr@SD"><title lang="es">La CQ</title></programme>
+<programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="Canal4.cr@SD"><title lang="es">Amores que Matan</title></programme>
+<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Canal4.cr@SD"><title lang="es">Aguila roja</title></programme>
+<programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="Canal4.cr@SD"><title lang="es">Crossing lines</title></programme>
+<programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="Canal4.cr@SD"><title lang="es">Raices</title></programme>
+<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="Canal4.cr@SD"><title lang="es">El Barco</title></programme>
+<programme start="20261129040000 +0000" stop="20261129053000 +0000" channel="Canal6.cr@SD"><title lang="es">Cine Repretel</title></programme>
+<programme start="20261129053000 +0000" stop="20261129070000 +0000" channel="Canal6.cr@SD"><title lang="es">Cine Repretel</title></programme>
+<programme start="20261129070000 +0000" stop="20261129090000 +0000" channel="Canal6.cr@SD"><title lang="es">Rookie blue</title></programme>
+<programme start="20261129090000 +0000" stop="20261129094500 +0000" channel="Canal6.cr@SD"><title lang="es">Highlander, El Inmortal</title></programme>
+<programme start="20261129094500 +0000" stop="20261129103000 +0000" channel="Canal6.cr@SD"><title lang="es">Fear Factor</title></programme>
+<programme start="20261129103000 +0000" stop="20261129110000 +0000" channel="Canal6.cr@SD"><title lang="es">Guinness records</title></programme>
+<programme start="20261129110000 +0000" stop="20261129120000 +0000" channel="Canal6.cr@SD"><title lang="es">Comisario Rex</title></programme>
+<programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="Canal6.cr@SD"><title lang="es">Scorpion</title></programme>
+<programme start="20261129130000 +0000" stop="20261129140000 +0000" channel="Canal6.cr@SD"><title lang="es">Wipeout</title></programme>
+<programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="Canal6.cr@SD"><title lang="es">NCIS: New Orleans</title><desc lang="es">NCIS: New Orleans es el equipo que se encarga de las investigaciones criminales relacionados con personal militar en esta ciudad conocida por su música.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/ncis_new_orleans.jpg</image></programme>
+<programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261129160000 +0000" stop="20261129170000 +0000" channel="Canal6.cr@SD"><title lang="es">American ninja warrior</title></programme>
+<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="Canal6.cr@SD"><title lang="es">NCIS: Los Ángeles</title><desc lang="es">Un equipo altamente entrenado y con lo último en tecnología se encarga de detener delincuentes peligrosos y elusivos que representan una amenaza al país.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/ncis_los_angeles.jpg</image></programme>
+<programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="Canal6.cr@SD"><title lang="es">Cine Repretel</title></programme>
+<programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Canal6.cr@SD"><title lang="es">Hudson &amp; Rex</title></programme>
+<programme start="20261129210000 +0000" stop="20261129213000 +0000" channel="Canal6.cr@SD"><title lang="es">Deportes Repretel</title></programme>
+<programme start="20261129213000 +0000" stop="20261129223000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261129223000 +0000" stop="20261129233000 +0000" channel="Canal6.cr@SD"><title lang="es">La historia completa</title></programme>
+<programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="Canal6.cr@SD"><title lang="es">Gigantes con Don Francisco</title></programme>
+<programme start="20261130003000 +0000" stop="20261130030000 +0000" channel="Canal6.cr@SD"><title lang="es">La Mascara</title></programme>
+<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
+<programme start="20261130040000 +0000" stop="20261130044500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261130044500 +0000" stop="20261130060000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujeres al Límite</title></programme>
+<programme start="20261130044500 +0000" stop="20261130060000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujeres al Límite</title></programme>
+<programme start="20261130060000 +0000" stop="20261130071500 +0000" channel="Canal6.cr@SD"><title lang="es">Secretos al desnudo</title></programme>
+<programme start="20261130071500 +0000" stop="20261130080000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261130080000 +0000" stop="20261130085000 +0000" channel="Canal6.cr@SD"><title lang="es">Legado de Amor</title></programme>
+<programme start="20261130085000 +0000" stop="20261130110000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261130110000 +0000" stop="20261130140000 +0000" channel="Canal6.cr@SD"><title lang="es">Giros</title></programme>
+<programme start="20261130140000 +0000" stop="20261130145500 +0000" channel="Canal6.cr@SD"><title lang="es">Dos mujeres, un camino</title></programme>
+<programme start="20261130145500 +0000" stop="20261130170000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="Canal6.cr@SD"><title lang="es">Amor de familia</title></programme>
+<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Canal6.cr@SD"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261130200000 +0000" stop="20261130215500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261130215500 +0000" stop="20261130230000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261130230000 +0000" stop="20261201000000 +0000" channel="Canal6.cr@SD"><title lang="es">Fruto prohíbido</title></programme>
+<programme start="20261201000000 +0000" stop="20261201010000 +0000" channel="Canal6.cr@SD"><title lang="es">Todo por mi familia</title></programme>
+<programme start="20261201010000 +0000" stop="20261201020000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261201020000 +0000" stop="20261201030000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
+<programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
+<programme start="20261201040000 +0000" stop="20261201044500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261201044500 +0000" stop="20261201060000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujeres al Límite</title></programme>
+<programme start="20261201044500 +0000" stop="20261201060000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujeres al Límite</title></programme>
+<programme start="20261201060000 +0000" stop="20261201071500 +0000" channel="Canal6.cr@SD"><title lang="es">Secretos al desnudo</title></programme>
+<programme start="20261201071500 +0000" stop="20261201080000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261201080000 +0000" stop="20261201085000 +0000" channel="Canal6.cr@SD"><title lang="es">Legado de Amor</title></programme>
+<programme start="20261201085000 +0000" stop="20261201110000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261201110000 +0000" stop="20261201140000 +0000" channel="Canal6.cr@SD"><title lang="es">Giros</title></programme>
+<programme start="20261201140000 +0000" stop="20261201145500 +0000" channel="Canal6.cr@SD"><title lang="es">Dos mujeres, un camino</title></programme>
+<programme start="20261201145500 +0000" stop="20261201170000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="Canal6.cr@SD"><title lang="es">Amor de familia</title></programme>
+<programme start="20261201180000 +0000" stop="20261201190000 +0000" channel="Canal6.cr@SD"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261201190000 +0000" stop="20261201200000 +0000" channel="Canal6.cr@SD"><title lang="es">Caso Cerrado</title></programme>
+<programme start="20261201200000 +0000" stop="20261201215500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261201215500 +0000" stop="20261201230000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="Canal6.cr@SD"><title lang="es">Fruto prohíbido</title></programme>
+<programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="Canal6.cr@SD"><title lang="es">Todo por mi familia</title></programme>
+<programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="Canal6.cr@SD"><title lang="es">Noticias Repretel</title></programme>
+<programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
+<programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujer, casos de la vida real</title></programme>
+<programme start="20261202040000 +0000" stop="20261202044500 +0000" channel="Canal6.cr@SD"><title lang="es">La Rosa de Guadalupe</title></programme>
+<programme start="20261202044500 +0000" stop="20261202060000 +0000" channel="Canal6.cr@SD"><title lang="es">Mujeres al Límite</title></programme>
+<programme start="20261129043000 +0000" stop="20261129053000 +0000" channel="Canal8.cr@SD"><title lang="es">La caliente</title></programme>
+<programme start="20261129053000 +0000" stop="20261129060000 +0000" channel="Canal8.cr@SD"><title lang="es">Éxitos del 8</title></programme>
+<programme start="20261129060000 +0000" stop="20261129070000 +0000" channel="Canal8.cr@SD"><title lang="es">TD Internacional</title></programme>
+<programme start="20261129070000 +0000" stop="20261129080000 +0000" channel="Canal8.cr@SD"><title lang="es">Mundo Bésame</title></programme>
+<programme start="20261129080000 +0000" stop="20261129090000 +0000" channel="Canal8.cr@SD"><title lang="es">Éxitos del 8</title></programme>
+<programme start="20261129090000 +0000" stop="20261129100000 +0000" channel="Canal8.cr@SD"><title lang="es">Éxitos del 8</title></programme>
+<programme start="20261129100000 +0000" stop="20261129110000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
+<programme start="20261129110000 +0000" stop="20261129113000 +0000" channel="Canal8.cr@SD"><title lang="es">Luz y vida</title></programme>
+<programme start="20261129113000 +0000" stop="20261129120000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
+<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="Canal8.cr@SD"><title lang="es">Luz y esperanza</title></programme>
+<programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
+<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="Canal8.cr@SD"><title lang="es">Elián</title></programme>
+<programme start="20261129133000 +0000" stop="20261129143000 +0000" channel="Canal8.cr@SD"><title lang="es">Santa Misa</title></programme>
+<programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="Canal8.cr@SD"><title lang="es">Música cristiana</title></programme>
+<programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
+<programme start="20261129160000 +0000" stop="20261129170000 +0000" channel="Canal8.cr@SD"><title lang="es">La caliente</title></programme>
+<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="Canal8.cr@SD"><title lang="es">Homenaje</title></programme>
+<programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="Canal8.cr@SD"><title lang="es">Inaudito Revelaciones</title></programme>
+<programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="Canal8.cr@SD"><title lang="es">Mundo Bésame</title></programme>
+<programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
+<programme start="20261129210000 +0000" stop="20261129230000 +0000" channel="Canal8.cr@SD"><title lang="es">Iluminación museo de los niños</title></programme>
+<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Canal8.cr@SD"><title lang="es">Sin pasaporte</title></programme>
+<programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="Canal8.cr@SD"><title lang="es">Un mundo sexual</title></programme>
+<programme start="20261130010000 +0000" stop="20261130013000 +0000" channel="Canal8.cr@SD"><title lang="es">Venciendo la crisis</title></programme>
+<programme start="20261130013000 +0000" stop="20261130023000 +0000" channel="Canal8.cr@SD"><title lang="es">A cachete</title></programme>
+<programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="Canal8.cr@SD"><title lang="es">El Curubito</title></programme>
+<programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Canal8.cr@SD"><title lang="es">El Curubito</title></programme>
+<programme start="20261130040000 +0000" stop="20261130060000 +0000" channel="Canal8.cr@SD"><title lang="es">SNSerio</title></programme>
+<programme start="20261130040000 +0000" stop="20261130060000 +0000" channel="Canal8.cr@SD"><title lang="es">SNSerio</title></programme>
+<programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="Canal8.cr@SD"><title lang="es">Mundo Bésame</title></programme>
+<programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="Canal8.cr@SD"><title lang="es">La caliente</title></programme>
+<programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="Canal8.cr@SD"><title lang="es">Inaudito Revelaciones</title></programme>
+<programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="Canal8.cr@SD"><title lang="es">Mi casa es su casa</title></programme>
+<programme start="20261130100000 +0000" stop="20261130103000 +0000" channel="Canal8.cr@SD"><title lang="es">Problemas y soluciones</title></programme>
+<programme start="20261130103000 +0000" stop="20261130110000 +0000" channel="Canal8.cr@SD"><title lang="es">Testigo Directo</title></programme>
+<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="Canal8.cr@SD"><title lang="es">Homenaje</title></programme>
+<programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="Canal8.cr@SD"><title lang="es">Alerta 8</title></programme>
+<programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="Canal8.cr@SD"><title lang="es">Telediario internacional</title></programme>
+<programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="Canal8.cr@SD"><title lang="es">Inaudito Revelaciones</title></programme>
+<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="Canal8.cr@SD"><title lang="es">Homenaje</title></programme>
+<programme start="20261130160000 +0000" stop="20261130180000 +0000" channel="Canal8.cr@SD"><title lang="es">Telediario en directo</title></programme>
+<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="Canal8.cr@SD"><title lang="es">Telediario internacional</title></programme>
+<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Canal8.cr@SD"><title lang="es">Tocando al corazón</title></programme>
+<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Canal8.cr@SD"><title lang="es">Mi casa es su casa</title></programme>
+<programme start="20261129050000 +0000" stop="20261129053000 +0000" channel="Canal11.cr@SD"><title lang="es">Héroes del norte</title></programme>
+<programme start="20261129053000 +0000" stop="20261129060000 +0000" channel="Canal11.cr@SD"><title lang="es">Cero en conducta</title></programme>
+<programme start="20261129060000 +0000" stop="20261129073000 +0000" channel="Canal11.cr@SD"><title lang="es">Cuatro contra el crimen</title></programme>
+<programme start="20261129073000 +0000" stop="20261129074500 +0000" channel="Canal11.cr@SD"><title lang="es">Noticiero Univisión</title></programme>
+<programme start="20261129074500 +0000" stop="20261129080000 +0000" channel="Canal11.cr@SD"><title lang="es">Casados con Hijos</title></programme>
+<programme start="20261129080000 +0000" stop="20261129090000 +0000" channel="Canal11.cr@SD"><title lang="es">Lo mejor de Las historias</title></programme>
+<programme start="20261129090000 +0000" stop="20261129100000 +0000" channel="Canal11.cr@SD"><title lang="es">Reino Animal</title></programme>
+<programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="Canal11.cr@SD"><title lang="es">Vic, el vikingo</title></programme>
+<programme start="20261129103000 +0000" stop="20261129104500 +0000" channel="Canal11.cr@SD"><title lang="es">Los padrinos mágicos</title></programme>
+<programme start="20261129104500 +0000" stop="20261129110000 +0000" channel="Canal11.cr@SD"><title lang="es">Pequeñas aventureras</title></programme>
+<programme start="20261129110000 +0000" stop="20261129120000 +0000" channel="Canal11.cr@SD"><title lang="es">Plaza Sésamo</title></programme>
+<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="Canal11.cr@SD"><title lang="es">Dino Ranch</title></programme>
+<programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="Canal11.cr@SD"><title lang="es">Heidi</title></programme>
+<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="Canal11.cr@SD"><title lang="es">El chavo animado</title></programme>
+<programme start="20261129133000 +0000" stop="20261129143000 +0000" channel="Canal11.cr@SD"><title lang="es">Beyblade Burst</title></programme>
+<programme start="20261129143000 +0000" stop="20261129153000 +0000" channel="Canal11.cr@SD"><title lang="es">Desafío Súper Humanos</title></programme>
+<programme start="20261129153000 +0000" stop="20261129170000 +0000" channel="Canal11.cr@SD"><title lang="es">Cinco en la carcel</title></programme>
+<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="Canal11.cr@SD"><title lang="es">Cronicas</title></programme>
+<programme start="20261129180000 +0000" stop="20261129183000 +0000" channel="Canal11.cr@SD"><title lang="es">El Príncipe del Barrio</title></programme>
+<programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="Canal11.cr@SD"><title lang="es">Tal para cual</title></programme>
+<programme start="20261129190000 +0000" stop="20261129193000 +0000" channel="Canal11.cr@SD"><title lang="es">La parodia</title></programme>
+<programme start="20261129193000 +0000" stop="20261129210000 +0000" channel="Canal11.cr@SD"><title lang="es">Hazme reir y serás millonario</title></programme>
+<programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="Canal11.cr@SD"><title lang="es">Santa Misa desde la Basílica de Los Ángeles</title></programme>
+<programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="Canal11.cr@SD"><title lang="es">Una familia de 10</title></programme>
+<programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="Canal11.cr@SD"><title lang="es">Relatos Macabrones</title></programme>
+<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Canal11.cr@SD"><title lang="es">Faisy nights</title></programme>
+<programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="Canal11.cr@SD"><title lang="es">Lo mejor de Las historias</title></programme>
+<programme start="20261130010000 +0000" stop="20261130020000 +0000" channel="Canal11.cr@SD"><title lang="es">Más noche</title></programme>
+<programme start="20261130020000 +0000" stop="20261130023000 +0000" channel="Canal11.cr@SD"><title lang="es">Noticiero Univisión</title></programme>
+<programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="Canal11.cr@SD"><title lang="es">Renta Congelada</title></programme>
+<programme start="20261130030000 +0000" stop="20261130034500 +0000" channel="Canal11.cr@SD"><title lang="es">Montse &amp; Joe</title></programme>
+<programme start="20261130034500 +0000" stop="20261130044500 +0000" channel="Canal11.cr@SD"><title lang="es">Miembros al aire</title></programme>
+<programme start="20261130044500 +0000" stop="20261130054500 +0000" channel="Canal11.cr@SD"><title lang="es">Netas divinas</title></programme>
+<programme start="20261130044500 +0000" stop="20261130054500 +0000" channel="Canal11.cr@SD"><title lang="es">Netas divinas</title></programme>
+<programme start="20261130054500 +0000" stop="20261130070000 +0000" channel="Canal11.cr@SD"><title lang="es">Laura sin censura</title></programme>
+<programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="Canal11.cr@SD"><title lang="es">El Gordo y la Flaca</title></programme>
+<programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="Canal11.cr@SD"><title lang="es">Las historias</title></programme>
+<programme start="20261130090000 +0000" stop="20261130120000 +0000" channel="Canal11.cr@SD"><title lang="es">Despierta América</title></programme>
+<programme start="20261130120000 +0000" stop="20261130140000 +0000" channel="Canal11.cr@SD"><title lang="es">120 minutos</title></programme>
+<programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="Canal11.cr@SD"><title lang="es">La Cocina de</title></programme>
+<programme start="20261130143000 +0000" stop="20261130153000 +0000" channel="Canal11.cr@SD"><title lang="es">Confesiones</title></programme>
+<programme start="20261130153000 +0000" stop="20261130163000 +0000" channel="Canal11.cr@SD"><title lang="es">Cuando los ángeles caen</title></programme>
+<programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="Canal11.cr@SD"><title lang="es">Noticiero Univisión - Edición digital</title></programme>
+<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="Canal11.cr@SD"><title lang="es">El Gordo y la Flaca</title></programme>
+<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="Canal11.cr@SD"><title lang="es">El Chapulín Colorado</title><desc lang="es">Una serie creada por Roberto Gómez Bolaños que relata las aventuras de un Superhéroe, reconocido por su Chipote Chillón y sus divertidas frases.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chapulin_colorado.jpg</image></programme>
+<programme start="20261130190000 +0000" stop="20261130200000 +0000" channel="Canal11.cr@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
+<programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="Canal11.cr@SD"><title lang="es">La mujer biónica</title></programme>
+<programme start="20261129043000 +0000" stop="20261129063000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
+<programme start="20261129063000 +0000" stop="20261129080000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Curubito</title></programme>
+<programme start="20261129080000 +0000" stop="20261129083000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">La lista de Erick</title></programme>
+<programme start="20261129083000 +0000" stop="20261129100000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Ciencia y Tecnología</title></programme>
+<programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
+<programme start="20261129103000 +0000" stop="20261129110000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
+<programme start="20261129110000 +0000" stop="20261129113000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Super libro</title></programme>
+<programme start="20261129113000 +0000" stop="20261129120000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Super libro</title></programme>
+<programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Equilibrio</title></programme>
+<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
+<programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">La lista de Erick</title></programme>
+<programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Fuerza latina</title></programme>
+<programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Visión futuro</title></programme>
+<programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">¡Aquí estoy!</title></programme>
+<programme start="20261129153000 +0000" stop="20261129160000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">¡Escápate!</title></programme>
+<programme start="20261129160000 +0000" stop="20261129163000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">RPM</title></programme>
+<programme start="20261129163000 +0000" stop="20261129170000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Enlaces</title></programme>
+<programme start="20261129170000 +0000" stop="20261129173000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">E Gamer</title></programme>
+<programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
+<programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Especial - Llego la hora</title></programme>
+<programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Resumen - Acción 360</title></programme>
+<programme start="20261129200000 +0000" stop="20261129213000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">El Curubito</title></programme>
+<programme start="20261129213000 +0000" stop="20261129223000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Resumen - Mesa de análisis</title></programme>
+<programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">¡Aquí estoy!</title></programme>
+<programme start="20261129230000 +0000" stop="20261129233000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Radiografía del crimen</title></programme>
+<programme start="20261129233000 +0000" stop="20261130000000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">RPM</title></programme>
+<programme start="20261130000000 +0000" stop="20261130010000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">El bien y el mal</title></programme>
+<programme start="20261130010000 +0000" stop="20261130030000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
+<programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
+<programme start="20261130033000 +0000" stop="20261130040000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
+<programme start="20261130040000 +0000" stop="20261130050000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">A confirmar</title></programme>
+<programme start="20261130050000 +0000" stop="20261130063000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Ciencia y Tecnología</title></programme>
+<programme start="20261130063000 +0000" stop="20261130070000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vida dura</title></programme>
+<programme start="20261130070000 +0000" stop="20261130073000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Vive +</title></programme>
+<programme start="20261130073000 +0000" stop="20261130080000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">La lista de Erick</title></programme>
+<programme start="20261130080000 +0000" stop="20261130110000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Desde buena mañana</title></programme>
+<programme start="20261130110000 +0000" stop="20261130130000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
+<programme start="20261130130000 +0000" stop="20261130150000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">En contexto</title></programme>
+<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Mesa de Análisis</title></programme>
+<programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Visión futuro</title></programme>
+<programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">RPM</title></programme>
+<programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Equilibrio</title></programme>
+<programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Tiempo extra</title></programme>
+<programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="ExtraTV42.cr@SD"><title lang="es">Llegó la Hora</title></programme>
+<programme start="20261129050000 +0000" stop="20261129070000 +0000" channel="FUTV.cr@SD"><title lang="es">CS Herediano vs. Escorpiones</title></programme>
+<programme start="20261129070000 +0000" stop="20261129080000 +0000" channel="FUTV.cr@SD"><title lang="es">A Fondo</title></programme>
+<programme start="20261129080000 +0000" stop="20261129100000 +0000" channel="FUTV.cr@SD"><title lang="es">Saprissa vs. Inter San Carlos</title><image>https://imagenes.gatotv.com/categorias/deportes/miniatura/saprissa_vs_inter_san_carlos.png</image></programme>
+<programme start="20261129100000 +0000" stop="20261129110000 +0000" channel="FUTV.cr@SD"><title lang="es">A Fondo</title></programme>
+<programme start="20261129110000 +0000" stop="20261129111500 +0000" channel="FUTV.cr@SD"><title lang="es">Cápsulas</title></programme>
+<programme start="20261129111500 +0000" stop="20261129114500 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV Gaming TV</title></programme>
+<programme start="20261129114500 +0000" stop="20261129124500 +0000" channel="FUTV.cr@SD"><title lang="es">Futbol TV y mas</title></programme>
+<programme start="20261129124500 +0000" stop="20261129150000 +0000" channel="FUTV.cr@SD"><title lang="es">Cartaginés vs. Sporting</title></programme>
+<programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="FUTV.cr@SD"><title lang="es">Fútbol amp</title></programme>
+<programme start="20261129160000 +0000" stop="20261129170000 +0000" channel="FUTV.cr@SD"><title lang="es">A Fondo</title></programme>
+<programme start="20261129170000 +0000" stop="20261129173000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV Gaming TV</title></programme>
+<programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="FUTV.cr@SD"><title lang="es">360 futsal</title></programme>
+<programme start="20261129180000 +0000" stop="20261129183000 +0000" channel="FUTV.cr@SD"><title lang="es">Acercándonos</title></programme>
+<programme start="20261129183000 +0000" stop="20261129184500 +0000" channel="FUTV.cr@SD"><title lang="es">360 futsal</title></programme>
+<programme start="20261129184500 +0000" stop="20261129210000 +0000" channel="FUTV.cr@SD"><title lang="es">Grecia vs. Sarchí</title></programme>
+<programme start="20261129210000 +0000" stop="20261129230000 +0000" channel="FUTV.cr@SD"><title lang="es">CS Cartaginés vs. Pérez Zeledón</title></programme>
+<programme start="20261129230000 +0000" stop="20261130010000 +0000" channel="FUTV.cr@SD"><title lang="es">Tiempo final</title></programme>
+<programme start="20261130010000 +0000" stop="20261130030000 +0000" channel="FUTV.cr@SD"><title lang="es">Dep. Saprissa vs. Inter San Carlos</title></programme>
+<programme start="20261130030000 +0000" stop="20261130050000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
+<programme start="20261130050000 +0000" stop="20261130070000 +0000" channel="FUTV.cr@SD"><title lang="es">Tiempo final</title></programme>
+<programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="FUTV.cr@SD"><title lang="es">Futbol TV y mas</title></programme>
+<programme start="20261130080000 +0000" stop="20261130120000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
+<programme start="20261130120000 +0000" stop="20261130140000 +0000" channel="FUTV.cr@SD"><title lang="es">Tiempo final</title></programme>
+<programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
+<programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="FUTV.cr@SD"><title lang="es">Fútbol en 60</title></programme>
+<programme start="20261130170000 +0000" stop="20261130210000 +0000" channel="FUTV.cr@SD"><title lang="es">FUTV</title></programme>
+<programme start="20261129031600 +0000" stop="20261129052000 +0000" channel="golden_costa_rica"><title lang="es">Los Ilusionistas: Nada es lo que Parece</title><desc lang="es">Un escuadrón del FBI busca a los más grandes ilusionistas del mundo que durante sus presentaciones dejan vacíos los bolsillos de empresarios corruptos.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/los_ilusionistas_nada_es_lo_que_parece.jpg</image></programme>
+<programme start="20261129052000 +0000" stop="20261129065200 +0000" channel="golden_costa_rica"><title lang="es">Ella es Ramona</title></programme>
+<programme start="20261129065200 +0000" stop="20261129083100 +0000" channel="golden_costa_rica"><title lang="es">Las aventuras de Robinson Crusoe</title></programme>
+<programme start="20261129083100 +0000" stop="20261129102100 +0000" channel="golden_costa_rica"><title lang="es">Otra película de huevos y un pollo</title></programme>
+<programme start="20261129102100 +0000" stop="20261129121900 +0000" channel="golden_costa_rica"><title lang="es">Un jefe en pañales 2 Negocios de familia</title></programme>
+<programme start="20261129121900 +0000" stop="20261129140700 +0000" channel="golden_costa_rica"><title lang="es">La Razón de Estar Contigo</title><desc lang="es">La perspectiva de vida de un perro narrada maravillosamente a través de su convivencia con los diferentes amos y lo que aprende de ellos.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/la_razon_de_estar_contigo.jpg</image></programme>
+<programme start="20261129140700 +0000" stop="20261129155800 +0000" channel="golden_costa_rica"><title lang="es">Quiero Robarme a la Novia</title><desc lang="es">Mientras Tom espera que su mejor amiga regrese de viaje para pedirle matrimonio se da cuenta que ella está comprometida, ahora deberá luchar para no perderla.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/quiero_robarme_a_la_novia.jpg</image></programme>
+<programme start="20261129155800 +0000" stop="20261129174500 +0000" channel="golden_costa_rica"><title lang="es">Matilda</title></programme>
+<programme start="20261129174500 +0000" stop="20261129205300 +0000" channel="golden_costa_rica"><title lang="es">Batman</title></programme>
+<programme start="20261129205300 +0000" stop="20261129230000 +0000" channel="golden_costa_rica"><title lang="es">Charlie y la fábrica de chocolate</title></programme>
+<programme start="20261129230000 +0000" stop="20261130011300 +0000" channel="golden_costa_rica"><title lang="es">Quisiera ser millonario</title></programme>
+<programme start="20261130011300 +0000" stop="20261130033000 +0000" channel="golden_costa_rica"><title lang="es">Diario de una pasión</title></programme>
+<programme start="20261130033000 +0000" stop="20261130051700 +0000" channel="golden_costa_rica"><title lang="es">Vicky Cristina Barcelona</title></programme>
+<programme start="20261130033000 +0000" stop="20261130051700 +0000" channel="golden_costa_rica"><title lang="es">Vicky Cristina Barcelona</title></programme>
+<programme start="20261130051700 +0000" stop="20261130064500 +0000" channel="golden_costa_rica"><title lang="es">Escuela para seductores</title></programme>
+<programme start="20261130064500 +0000" stop="20261130082600 +0000" channel="golden_costa_rica"><title lang="es">Un milagro inesperado</title></programme>
+<programme start="20261130082600 +0000" stop="20261130102600 +0000" channel="golden_costa_rica"><title lang="es">Serena</title></programme>
+<programme start="20261130102600 +0000" stop="20261130121000 +0000" channel="golden_costa_rica"><title lang="es">Mi segunda vez</title></programme>
+<programme start="20261130121000 +0000" stop="20261130142500 +0000" channel="golden_costa_rica"><title lang="es">Diario de una pasión</title></programme>
+<programme start="20261130142500 +0000" stop="20261130173300 +0000" channel="golden_costa_rica"><title lang="es">Batman</title></programme>
+<programme start="20261130173300 +0000" stop="20261130191500 +0000" channel="golden_costa_rica"><title lang="es">Elektra</title></programme>
+<programme start="20261130191500 +0000" stop="20261130210200 +0000" channel="golden_costa_rica"><title lang="es">Matando Cabos</title><desc lang="es">Dos ejecutivos buscaran la manera de regresar a su jefe, Oscar Cabos (Pedro Armendáriz Jr.), sano y salvo a casa.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/matando_cabos.jpg</image></programme>
+<programme start="20261129045500 +0000" stop="20261129054500 +0000" channel="history_costa_rica"><title lang="es">Lo mejor de El precio de la historia</title></programme>
+<programme start="20261129054500 +0000" stop="20261129063000 +0000" channel="history_costa_rica"><title lang="es">Lo mejor de El precio de la historia</title></programme>
+<programme start="20261129063000 +0000" stop="20261129071500 +0000" channel="history_costa_rica"><title lang="es">Lo mejor de El precio de la historia</title></programme>
+<programme start="20261129071500 +0000" stop="20261129080000 +0000" channel="history_costa_rica"><title lang="es">Lo mejor de El precio de la historia</title></programme>
+<programme start="20261129080000 +0000" stop="20261129082500 +0000" channel="history_costa_rica"><title lang="es">El Precio de la Historia</title><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_precio_de_la_historia.jpg</image></programme>
+<programme start="20261129082500 +0000" stop="20261129091500 +0000" channel="history_costa_rica"><title lang="es">Lo mejor de El precio de la historia</title></programme>
+<programme start="20261129091500 +0000" stop="20261129100000 +0000" channel="history_costa_rica"><title lang="es">Lo mejor de El precio de la historia</title></programme>
+<programme start="20261129100000 +0000" stop="20261129110000 +0000" channel="history_costa_rica"><title lang="es">Grandes tesoros de la historia con Mike Wolfe</title></programme>
+<programme start="20261129110000 +0000" stop="20261129120000 +0000" channel="history_costa_rica"><title lang="es">Casos insólitos de la historia</title></programme>
+<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="history_costa_rica"><title lang="es">Testigo de la historia</title></programme>
+<programme start="20261129123000 +0000" stop="20261129142000 +0000" channel="history_costa_rica"><title lang="es">Malvinas la retirada</title></programme>
+<programme start="20261129142000 +0000" stop="20261129144500 +0000" channel="history_costa_rica"><title lang="es">Derrochadores Ancestrales</title></programme>
+<programme start="20261129144500 +0000" stop="20261129151000 +0000" channel="history_costa_rica"><title lang="es">Derrochadores Ancestrales</title></programme>
+<programme start="20261129151000 +0000" stop="20261129160000 +0000" channel="history_costa_rica"><title lang="es">Gigantes de la industria mega marcas</title></programme>
+<programme start="20261129160000 +0000" stop="20261129165000 +0000" channel="history_costa_rica"><title lang="es">Grandes tesoros de la historia con Mike Wolfe</title></programme>
+<programme start="20261129165000 +0000" stop="20261129174500 +0000" channel="history_costa_rica"><title lang="es">Grandes máquinas de la historia con Dolph Lundgren</title></programme>
+<programme start="20261129174500 +0000" stop="20261129184000 +0000" channel="history_costa_rica"><title lang="es">Destrucción Decodificada</title></programme>
+<programme start="20261129184000 +0000" stop="20261129202000 +0000" channel="history_costa_rica"><title lang="es">La caída de El Chapo</title></programme>
+<programme start="20261129202000 +0000" stop="20261129211500 +0000" channel="history_costa_rica"><title lang="es">Casos insólitos de la historia</title></programme>
+<programme start="20261129211500 +0000" stop="20261129221000 +0000" channel="history_costa_rica"><title lang="es">Casos insólitos de la historia</title></programme>
+<programme start="20261129221000 +0000" stop="20261129230500 +0000" channel="history_costa_rica"><title lang="es">Historias arriesgadas con Henry Winkler</title></programme>
+<programme start="20261129230500 +0000" stop="20261130000000 +0000" channel="history_costa_rica"><title lang="es">Historias arriesgadas con Henry Winkler</title></programme>
+<programme start="20261130000000 +0000" stop="20261130005500 +0000" channel="history_costa_rica"><title lang="es">Historias arriesgadas con Henry Winkler</title></programme>
+<programme start="20261130005500 +0000" stop="20261130014500 +0000" channel="history_costa_rica"><title lang="es">Historias arriesgadas con Henry Winkler</title></programme>
+<programme start="20261130014500 +0000" stop="20261130023500 +0000" channel="history_costa_rica"><title lang="es">Historias arriesgadas con Henry Winkler</title></programme>
+<programme start="20261130023500 +0000" stop="20261130040500 +0000" channel="history_costa_rica"><title lang="es">El ADN de Jesús la búsqueda</title></programme>
+<programme start="20261130040500 +0000" stop="20261130045000 +0000" channel="history_costa_rica"><title lang="es">Segunda Guerra Mundial con Tom Hanks</title></programme>
+<programme start="20261130045000 +0000" stop="20261130051500 +0000" channel="history_costa_rica"><title lang="es">Crónicas de la mafia</title></programme>
+<programme start="20261130045000 +0000" stop="20261130051500 +0000" channel="history_costa_rica"><title lang="es">Crónicas de la mafia</title></programme>
+<programme start="20261130051500 +0000" stop="20261130054000 +0000" channel="history_costa_rica"><title lang="es">Crónicas de la mafia</title></programme>
+<programme start="20261130054000 +0000" stop="20261130062500 +0000" channel="history_costa_rica"><title lang="es">Grandes misterios de la historia con Laurence Fishburne</title></programme>
+<programme start="20261130062500 +0000" stop="20261130065000 +0000" channel="history_costa_rica"><title lang="es">Testigo de la historia</title></programme>
+<programme start="20261130065000 +0000" stop="20261130071500 +0000" channel="history_costa_rica"><title lang="es">Testigo de la historia</title></programme>
+<programme start="20261130071500 +0000" stop="20261130080000 +0000" channel="history_costa_rica"><title lang="es">Cazadores de tesoros</title></programme>
+<programme start="20261130080000 +0000" stop="20261130082500 +0000" channel="history_costa_rica"><title lang="es">Lo mejor de El precio de la historia</title></programme>
+<programme start="20261130082500 +0000" stop="20261130091000 +0000" channel="history_costa_rica"><title lang="es">El Precio de la Historia</title><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_precio_de_la_historia.jpg</image></programme>
+<programme start="20261130091000 +0000" stop="20261130100000 +0000" channel="history_costa_rica"><title lang="es">El Precio de la Historia</title><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_precio_de_la_historia.jpg</image></programme>
+<programme start="20261130100000 +0000" stop="20261130110000 +0000" channel="history_costa_rica"><title lang="es">Ciudades Ocultas</title></programme>
+<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="history_costa_rica"><title lang="es">Increíble con Dan Aykroyd</title></programme>
+<programme start="20261130120000 +0000" stop="20261130125000 +0000" channel="history_costa_rica"><title lang="es">Restauraciones Secretas</title></programme>
+<programme start="20261130125000 +0000" stop="20261130134000 +0000" channel="history_costa_rica"><title lang="es">¿Qué salió mal?</title></programme>
+<programme start="20261130134000 +0000" stop="20261130151000 +0000" channel="history_costa_rica"><title lang="es">Alcatraz escape y misterio</title></programme>
+<programme start="20261130151000 +0000" stop="20261130160000 +0000" channel="history_costa_rica"><title lang="es">Segunda Guerra Mundial con Tom Hanks</title></programme>
+<programme start="20261130160000 +0000" stop="20261130165000 +0000" channel="history_costa_rica"><title lang="es">Los 7 pecados capitales</title></programme>
+<programme start="20261130165000 +0000" stop="20261130174500 +0000" channel="history_costa_rica"><title lang="es">Cosas extrañas de la historia</title></programme>
+<programme start="20261130174500 +0000" stop="20261130183500 +0000" channel="history_costa_rica"><title lang="es">Expedientes desclasificados con david duchovny</title></programme>
+<programme start="20261130183500 +0000" stop="20261130192500 +0000" channel="history_costa_rica"><title lang="es">Grandes misterios de la historia con Laurence Fishburne</title></programme>
+<programme start="20261130192500 +0000" stop="20261130201500 +0000" channel="history_costa_rica"><title lang="es">Misterios inexplorados con danny trejo</title></programme>
+<programme start="20261130201500 +0000" stop="20261130211000 +0000" channel="history_costa_rica"><title lang="es">Increíble con Dan Aykroyd</title></programme>
+<programme start="20261129050000 +0000" stop="20261129070000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine madrugada</title></programme>
 <programme start="20261129070000 +0000" stop="20261129090000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine madrugada</title></programme>
-<programme start="20261129090000 +0000" stop="20261129110000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine madrugada</title></programme>
-<programme start="20261129110000 +0000" stop="20261129130000 +0000" channel="Teletica7.cr@SD"><title lang="es">Bloque Religioso</title></programme>
-<programme start="20261129130000 +0000" stop="20261129150000 +0000" channel="Teletica7.cr@SD"><title lang="es">Brighton and Hove Albion vs. Newcastle Unitedtd.</title></programme>
-<programme start="20261129150000 +0000" stop="20261129160000 +0000" channel="Teletica7.cr@SD"><title lang="es">Deporte +</title></programme>
-<programme start="20261129160000 +0000" stop="20261129163000 +0000" channel="Teletica7.cr@SD"><title lang="es">RPM</title></programme>
-<programme start="20261129163000 +0000" stop="20261129183000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine Matineé</title></programme>
-<programme start="20261129183000 +0000" stop="20261129200000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine para todos</title></programme>
-<programme start="20261129200000 +0000" stop="20261129220000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cineteca</title></programme>
-<programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="Teletica7.cr@SD"><title lang="es">Estadio</title></programme>
-<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Teletica7.cr@SD"><title lang="es">Telenoticias</title></programme>
-<programme start="20261130000000 +0000" stop="20261130030000 +0000" channel="Teletica7.cr@SD"><title lang="es">Mira quien baila</title></programme>
-<programme start="20261130030000 +0000" stop="20261130050000 +0000" channel="Teletica7.cr@SD"><title lang="es">Super cine</title></programme>
-<programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="Teletica7.cr@SD"><title lang="es">Serie</title></programme>
-<programme start="20261130053000 +0000" stop="20261130063000 +0000" channel="Teletica7.cr@SD"><title lang="es">De boca en boca</title></programme>
-<programme start="20261130063000 +0000" stop="20261130073000 +0000" channel="Teletica7.cr@SD"><title lang="es">¡Qué buena tarde!</title></programme>
-<programme start="20261130073000 +0000" stop="20261130083000 +0000" channel="Teletica7.cr@SD"><title lang="es">100 latinos dijeron</title></programme>
-<programme start="20261130083000 +0000" stop="20261130093000 +0000" channel="Teletica7.cr@SD"><title lang="es">Serie</title></programme>
-<programme start="20261130093000 +0000" stop="20261130103000 +0000" channel="Teletica7.cr@SD"><title lang="es">Serie</title></programme>
-<programme start="20261130103000 +0000" stop="20261130110000 +0000" channel="Teletica7.cr@SD"><title lang="es">Más que noticias</title></programme>
-<programme start="20261130110000 +0000" stop="20261130130000 +0000" channel="Teletica7.cr@SD"><title lang="es">Telenoticias matutina</title></programme>
-<programme start="20261130130000 +0000" stop="20261130150000 +0000" channel="Teletica7.cr@SD"><title lang="es">Buen día</title></programme>
-<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="Teletica7.cr@SD"><title lang="es">Los Doctores</title></programme>
-<programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="Teletica7.cr@SD"><title lang="es">Calle 7 - Informativo</title></programme>
-<programme start="20261130170000 +0000" stop="20261130183000 +0000" channel="Teletica7.cr@SD"><title lang="es">Telenoticias - Meridiana</title></programme>
-<programme start="20261130183000 +0000" stop="20261130193000 +0000" channel="Teletica7.cr@SD"><title lang="es">De boca en boca</title></programme>
-<programme start="20261130193000 +0000" stop="20261130203000 +0000" channel="Teletica7.cr@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261130203000 +0000" stop="20261130213000 +0000" channel="Teletica7.cr@SD"><title lang="es">Masterchef Celebrity Colombia</title></programme>
-<programme start="20261130213000 +0000" stop="20261130223000 +0000" channel="Teletica7.cr@SD"><title lang="es">100 latinos dijeron</title></programme>
-<programme start="20261130223000 +0000" stop="20261130233000 +0000" channel="Teletica7.cr@SD"><title lang="es">¡Qué buena tarde!</title></programme>
+<programme start="20261129090000 +0000" stop="20261129110000 +0000" channel="Teletica7.cr@SD"><title lang="es">Bloque Religioso</title></programme>
+<programme start="20261129110000 +0000" stop="20261129130000 +0000" channel="Teletica7.cr@SD"><title lang="es">Brighton and Hove Albion vs. Newcastle Unitedtd.</title></programme>
+<programme start="20261129130000 +0000" stop="20261129140000 +0000" channel="Teletica7.cr@SD"><title lang="es">Deporte +</title></programme>
+<programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="Teletica7.cr@SD"><title lang="es">RPM</title></programme>
+<programme start="20261129143000 +0000" stop="20261129163000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine Matineé</title></programme>
+<programme start="20261129163000 +0000" stop="20261129180000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cine para todos</title></programme>
+<programme start="20261129180000 +0000" stop="20261129200000 +0000" channel="Teletica7.cr@SD"><title lang="es">Cineteca</title></programme>
+<programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Teletica7.cr@SD"><title lang="es">Estadio</title></programme>
+<programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="Teletica7.cr@SD"><title lang="es">Telenoticias</title></programme>
+<programme start="20261129220000 +0000" stop="20261130010000 +0000" channel="Teletica7.cr@SD"><title lang="es">Mira quien baila</title></programme>
+<programme start="20261130010000 +0000" stop="20261130030000 +0000" channel="Teletica7.cr@SD"><title lang="es">Super cine</title></programme>
+<programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="Teletica7.cr@SD"><title lang="es">Serie</title></programme>
+<programme start="20261130033000 +0000" stop="20261130043000 +0000" channel="Teletica7.cr@SD"><title lang="es">De boca en boca</title></programme>
+<programme start="20261130043000 +0000" stop="20261130053000 +0000" channel="Teletica7.cr@SD"><title lang="es">¡Qué buena tarde!</title></programme>
+<programme start="20261130043000 +0000" stop="20261130053000 +0000" channel="Teletica7.cr@SD"><title lang="es">¡Qué buena tarde!</title></programme>
+<programme start="20261130053000 +0000" stop="20261130063000 +0000" channel="Teletica7.cr@SD"><title lang="es">100 latinos dijeron</title></programme>
+<programme start="20261130063000 +0000" stop="20261130073000 +0000" channel="Teletica7.cr@SD"><title lang="es">Serie</title></programme>
+<programme start="20261130073000 +0000" stop="20261130083000 +0000" channel="Teletica7.cr@SD"><title lang="es">Serie</title></programme>
+<programme start="20261130083000 +0000" stop="20261130090000 +0000" channel="Teletica7.cr@SD"><title lang="es">Más que noticias</title></programme>
+<programme start="20261130090000 +0000" stop="20261130110000 +0000" channel="Teletica7.cr@SD"><title lang="es">Telenoticias matutina</title></programme>
+<programme start="20261130110000 +0000" stop="20261130130000 +0000" channel="Teletica7.cr@SD"><title lang="es">Buen día</title></programme>
+<programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="Teletica7.cr@SD"><title lang="es">Los Doctores</title></programme>
+<programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="Teletica7.cr@SD"><title lang="es">Calle 7 - Informativo</title></programme>
+<programme start="20261130150000 +0000" stop="20261130163000 +0000" channel="Teletica7.cr@SD"><title lang="es">Telenoticias - Meridiana</title></programme>
+<programme start="20261130163000 +0000" stop="20261130173000 +0000" channel="Teletica7.cr@SD"><title lang="es">De boca en boca</title></programme>
+<programme start="20261130173000 +0000" stop="20261130183000 +0000" channel="Teletica7.cr@SD"><title lang="es">Bahar</title></programme>
+<programme start="20261130183000 +0000" stop="20261130193000 +0000" channel="Teletica7.cr@SD"><title lang="es">Masterchef Celebrity Colombia</title></programme>
+<programme start="20261130193000 +0000" stop="20261130203000 +0000" channel="Teletica7.cr@SD"><title lang="es">100 latinos dijeron</title></programme>
+<programme start="20261130203000 +0000" stop="20261130213000 +0000" channel="Teletica7.cr@SD"><title lang="es">¡Qué buena tarde!</title></programme>
 </tv>
