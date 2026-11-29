@@ -8,6 +8,6 @@
   <channel site="gatotv.com" site_id="extra_tv_42_de_costa_rica" lang="es" xmltv_id="ExtraTV42.cr@SD">Canal Extra TV 42 de Costa Rica</channel>
   <channel site="gatotv.com" site_id="futv" lang="es" xmltv_id="FUTV.cr@SD">Canal FUTV</channel>
   <channel site="gatotv.com" site_id="tigo_sports_costa_rica" lang="es" xmltv_id="TigoSports.cr@SD">Canal Tigo Sports (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="golden_costa_rica" lang="es" xmltv_id="">Canal Golden (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="history_costa_rica" lang="es" xmltv_id="">Canal History (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="golden_costa_rica" lang="es" xmltv_id="Golden CR">Canal Golden (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="history_costa_rica" lang="es" xmltv_id="History CR">Canal History (Costa Rica)</channel>
 </channels>
