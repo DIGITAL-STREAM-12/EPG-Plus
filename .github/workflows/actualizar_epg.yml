@@ -37,6 +37,15 @@ jobs:
             --delay=500 \
             --timeout=30000
 
+      - name: Formatear XML con sangría
+        run: |
+          python3 -c '
+          import xml.etree.ElementTree as ET
+          tree = ET.parse("epg.xml")
+          ET.indent(tree, space="  ")
+          tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
+          '
+
       - name: Verificar y publicar epg.xml
         run: |
           if [ ! -s "${GITHUB_WORKSPACE}/epg.xml" ]; then
