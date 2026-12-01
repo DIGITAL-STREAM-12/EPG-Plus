@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
-  <channel site="gatotv.com" site_id="4_de_costa_rica" lang="es" xmltv_id="Canal4.cr@SD">Canal 4 de Costa Rica</channel>
-  <channel site="gatotv.com" site_id="6_de_costa_rica" lang="es" xmltv_id="Canal6.cr@SD">Canal 6 de Costa Rica</channel>
-  <channel site="gatotv.com" site_id="7_de_costa_rica_teletica" lang="es" xmltv_id="Teletica7.cr@SD">Canal 7 de Costa Rica (Teletica)</channel>
-  <channel site="gatotv.com" site_id="multimedios_costa_rica" lang="es" xmltv_id="Canal8.cr@SD">Canal Multimedios (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="11_de_costa_rica" lang="es" xmltv_id="Canal11.cr@SD">Canal 11 de Costa Rica</channel>
+  <channel site="gatotv.com" site_id="4_de_costa_rica" lang="es" xmltv_id="Repretel 4">Canal 4 de Costa Rica</channel>
+  <channel site="gatotv.com" site_id="6_de_costa_rica" lang="es" xmltv_id="Repretel 6">Canal 6 de Costa Rica</channel>
+  <channel site="gatotv.com" site_id="7_de_costa_rica_teletica" lang="es" xmltv_id="Teletica">Canal 7 de Costa Rica (Teletica)</channel>
+  <channel site="gatotv.com" site_id="multimedios_costa_rica" lang="es" xmltv_id="Multimedios 8">Canal Multimedios (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="11_de_costa_rica" lang="es" xmltv_id="Repretel 11">Canal 11 de Costa Rica</channel>
   <channel site="gatotv.com" site_id="13_de_costa_rica" lang="es" xmltv_id="Sinart 13 CR">Canal 13 de Costa Rica</channel>
-  <channel site="gatotv.com" site_id="extra_tv_42_de_costa_rica" lang="es" xmltv_id="ExtraTV42.cr@SD">Canal Extra TV 42 de Costa Rica</channel>
-  <channel site="gatotv.com" site_id="futv" lang="es" xmltv_id="FUTV.cr@SD">Canal FUTV</channel>
+  <channel site="gatotv.com" site_id="extra_tv_42_de_costa_rica" lang="es" xmltv_id="Extra TV 42">Canal Extra TV 42 de Costa Rica</channel>
+  <channel site="gatotv.com" site_id="futv" lang="es" xmltv_id="FUTV">Canal FUTV</channel>
   <channel site="gatotv.com" site_id="a_y_e_costa_rica" lang="es" xmltv_id="A&amp;E CR">Canal A&amp;E (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="amc_costa_rica" lang="es" xmltv_id="AMC CR">Canal AMC (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="amc_series_costa_rica" lang="es" xmltv_id="AMC Series CR">Canal AMC Series (Costa Rica)</channel>
@@ -54,7 +54,6 @@
   <channel site="gatotv.com" site_id="space_costa_rica" lang="es" xmltv_id="Space CR">Canal Space (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="star_channel_costa_rica" lang="es" xmltv_id="Star Ch CR">Canal Star Channel (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="studio_universal_costa_rica" lang="es" xmltv_id="Studio Universal CR">Canal Studio Universal (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="syfy_ecuador" lang="es" xmltv_id="Canal Usa CR">Canal Syfy (Ecuador)</channel>
   <channel site="gatotv.com" site_id="tcm_costa_rica" lang="es" xmltv_id="TCM CR">Canal TCM (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="telemundo_costa_rica" lang="es" xmltv_id="Telemundo Int. CR">Canal Telemundo (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="tlc_costa_rica" lang="es" xmltv_id="TLC CR">Canal TLC (Costa Rica)</channel>
