@@ -8,20 +8,19 @@
   <channel site="gatotv.com" site_id="13_de_costa_rica" lang="es" xmltv_id="Sinart 13 CR">Canal 13 de Costa Rica</channel>
   <channel site="gatotv.com" site_id="extra_tv_42_de_costa_rica" lang="es" xmltv_id="ExtraTV42.cr@SD">Canal Extra TV 42 de Costa Rica</channel>
   <channel site="gatotv.com" site_id="futv" lang="es" xmltv_id="FUTV.cr@SD">Canal FUTV</channel>
-  <channel site="gatotv.com" site_id="tigo_sports_costa_rica" lang="es" xmltv_id="TigoSports.cr@SD">Canal Tigo Sports (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="a_y_e_costa_rica" lang="es" xmltv_id="A&E CR">Canal A&amp;E (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="a_y_e_costa_rica" lang="es" xmltv_id="A&amp;E CR">Canal A&amp;E (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="amc_costa_rica" lang="es" xmltv_id="AMC CR">Canal AMC (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="amc_series_costa_rica" lang="es" xmltv_id="AMC Series CR">Canal AMC Series (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="animal_planet_costa_rica" lang="es" xmltv_id="Animal Planet CR">Canal Animal Planet (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="axn_costa_rica" lang="es" xmltv_id="AXN CR">Canal AXN (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="boomerang_costa_rica" lang="es" xmltv_id="">Canal Boomerang (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="cartoon_network_costa_rica" lang="es" xmltv_id="">Canal Cartoon Network (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="boomerang_costa_rica" lang="es" xmltv_id="Boomerang">Canal Boomerang (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="cartoon_network_costa_rica" lang="es" xmltv_id="Cartoon Network">Canal Cartoon Network (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cartoonito_costa_rica" lang="es" xmltv_id="Cartoonito CR">Canal Cartoonito (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cinecanal_costa_rica" lang="es" xmltv_id="Cinecanal CR">Canal Cinecanal (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cinemax_costa_rica" lang="es" xmltv_id="Cinemax CR">Canal Cinemax (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="comedy_central_costa_rica" lang="es" xmltv_id="Comedy Central CR">Canal Comedy Central (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="discovery_channel_costa_rica" lang="es" xmltv_id="Discovery Ch CR">Canal Discovery Channel (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="discovery_home_and_health_costa_rica" lang="es" xmltv_id="Discovery H&H CR">Canal Discovery Home &amp; Health (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="discovery_home_and_health_costa_rica" lang="es" xmltv_id="Discovery H&amp;H CR">Canal Discovery Home &amp; Health (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="investigation_discovery_costa_rica" lang="es" xmltv_id="Discovery ID CR">Canal Investigation Discovery (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="discovery_kids_costa_rica" lang="es" xmltv_id="Discovery Kids CR">Canal Discovery Kids (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="disney_channel_costa_rica" lang="es" xmltv_id="Disney Ch CR">Canal Disney Channel (Costa Rica)</channel>
