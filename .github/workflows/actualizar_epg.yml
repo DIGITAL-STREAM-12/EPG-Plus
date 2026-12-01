@@ -37,14 +37,26 @@ jobs:
             --delay=500 \
             --timeout=30000
 
-      - name: Formatear XML con sangría
+      - name: Convertir zona horaria (-0600) y formatear XML
         run: |
-          python3 -c '
+          python3 - <<'EOF'
           import xml.etree.ElementTree as ET
+          from datetime import datetime, timedelta, timezone
+
+          tz_cr = timezone(timedelta(hours=-6))
           tree = ET.parse("epg.xml")
+          root = tree.getroot()
+
+          for prog in root.findall("programme"):
+              for attr in ("start", "stop"):
+                  val = prog.get(attr)
+                  if val:
+                      dt = datetime.strptime(val.strip(), "%Y%m%d%H%M%S %z").astimezone(tz_cr)
+                      prog.set(attr, dt.strftime("%Y%m%d%H%M%S %z"))
+
           ET.indent(tree, space="  ")
           tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
-          '
+          EOF
 
       - name: Verificar y publicar epg.xml
         run: |
