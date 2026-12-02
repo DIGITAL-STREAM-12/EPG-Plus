@@ -2,7 +2,7 @@ name: Actualizar EPG desde iptv-org
 
 on:
   schedule:
-    - cron: '0 6 * * *' # Todos los días a las 06:00 UTC (00:00 en Costa Rica)
+    - cron: '30 11 * * *' # Todos los días a las 11:30 UTC (05:30 en Costa Rica)
   workflow_dispatch: # Permite ejecución manual desde la pestaña Actions
 
 jobs:
