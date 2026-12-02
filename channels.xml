@@ -66,4 +66,17 @@
   <channel site="gatotv.com" site_id="univision_costa_rica" lang="es" xmltv_id="Univision CR">Canal Univision (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="usa_network_costa_rica" lang="es" xmltv_id="Usa Network CR">Canal USA Network (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="warner_tv_costa_rica" lang="es" xmltv_id="Warner TV CR">Canal Warner TV (Costa Rica)</channel>
+  <channel site="gatotv.com" site_id="2_de_nicaragua_televicentro" lang="es" xmltv_id="2 de Nicaragua">Canal 2 de Nicaragua (Televicentro)</channel>
+  <channel site="gatotv.com" site_id="6_de_nicaragua" lang="es" xmltv_id="6 de Nicaragua">Canal 6 de Nicaragua</channel>
+  <channel site="gatotv.com" site_id="13_de_nicaragua" lang="es" xmltv_id="13 de Nicaragua">Canal 13 de Nicaragua (Viva Nicaragua)</channel>
+  <channel site="gatotv.com" site_id="fox_sports_nicaragua" lang="es" xmltv_id="Fox Sports Nica">Canal Fox Sports (Nicaragua)</channel>
+  <channel site="gatotv.com" site_id="3_de_guatemala" lang="es" xmltv_id="3 de Guatemala">Canal 3 de Guatemala</channel>
+  <channel site="gatotv.com" site_id="7_de_guatemala" lang="es" xmltv_id="Televisiete.gt@SD">Canal 7 de Guatemala</channel>
+  <channel site="gatotv.com" site_id="11_de_guatemala" lang="es" xmltv_id="TeleOnce.gt@SD">Canal 11 de Guatemala</channel>
+  <channel site="gatotv.com" site_id="13_de_guatemala" lang="es" xmltv_id="13 de Guatemala">Canal 13 de Guatemala</channel>
+  <channel site="gatotv.com" site_id="27_de_guatemala" lang="es" xmltv_id="27 de Guatemala">Canal 27 de Guatemala</channel>
+  <channel site="gatotv.com" site_id="fox_guatemala" lang="es" xmltv_id="Fox Sports GT">Canal Fox (Guatemala)</channel>
+  <channel site="gatotv.com" site_id="antigua" lang="es" xmltv_id="CanalAntigua.gt@SD">Canal Antigua (Guatemala)</channel>
+  <channel site="gatotv.com" site_id="guatevision" lang="es" xmltv_id="Guatevision.gt@SD">Canal Guatevisión</channel>
+  
   </channels>
