@@ -6,6 +6,7 @@
   <channel site="gatotv.com" site_id="multimedios_costa_rica" lang="es" xmltv_id="Multimedios 8">Canal Multimedios (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="11_de_costa_rica" lang="es" xmltv_id="Repretel 11">Canal 11 de Costa Rica</channel>
   <channel site="gatotv.com" site_id="13_de_costa_rica" lang="es" xmltv_id="Sinart 13 CR">Canal 13 de Costa Rica</channel>
+  <channel site="https://quince.ucr.ac.cr/nuestra-programacion/" site_id="quinceucr.cr" lang="es" xmltv_id="15 UCR">Quince UCR</channel>
   <channel site="gatotv.com" site_id="extra_tv_42_de_costa_rica" lang="es" xmltv_id="Extra TV 42">Canal Extra TV 42 de Costa Rica</channel>
   <channel site="gatotv.com" site_id="futv" lang="es" xmltv_id="FUTV">Canal FUTV</channel>
   <channel site="gatotv.com" site_id="a_y_e_costa_rica" lang="es" xmltv_id="A&amp;E CR">Canal A&amp;E (Costa Rica)</channel>
