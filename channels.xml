@@ -129,4 +129,5 @@
   <channel site="directv.com" site_id="2ec64545-91c5-4f3a-9934-d9633962fe3b" lang="es" xmltv_id="Espn Deportes">ESPN Deportes HD</channel>
   <channel site="directv.com" site_id="45c68715-9c20-4897-9235-8ec996d2af97" lang="es" xmltv_id="Fox Deportes">FOX Deportes HD</channel>
   <channel site="gatotv.com" site_id="fox_centroamerica" lang="es" xmltv_id="Fox Plus">Canal FOX Centroamérica</channel>
+  <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="CaracolTV.co@SD">Canal Caracol (Colombia)</channel>
   </channels>
