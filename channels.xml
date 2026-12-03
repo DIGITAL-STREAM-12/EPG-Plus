@@ -123,7 +123,7 @@
   <channel site="reportv.com.ar" site_id="934" lang="es" xmltv_id="MeridianoTV.ve@SD">MERIDIANO TV</channel>
   <channel site="siba.com.co" site_id="949" lang="es" xmltv_id="Inti">INTI HD</channel>
   <channel site="tv.movistar.com.pe" site_id="lch5623" lang="es" xmltv_id="Clover">CLOVER</channel>
-  <channel site="tv.movistar.com.pe" site_id="lch7216" lang="es" xmltv_id="">L1MAX</channel>
+  <channel site="tv.movistar.com.pe" site_id="lch7216" lang="es" xmltv_id="L1 Max">L1MAX</channel>
   <channel site="watch.whaletvplus.com" site_id="584532704499467702" lang="es" xmltv_id="Pelimex">Pelimex</channel>
   <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/35401" lang="es" xmltv_id="DePeli Plus">DEPELUS</channel>
   <channel site="directv.com" site_id="2ec64545-91c5-4f3a-9934-d9633962fe3b" lang="es" xmltv_id="Espn Deportes">ESPN Deportes HD</channel>
