@@ -97,14 +97,23 @@
   <channel site="gatotv.com" site_id="tvmax" lang="es" xmltv_id="TVMax.pa@SD">Canal 9 de Panamá (TVMax)</channel>
   <channel site="gatotv.com" site_id="13_de_panama" lang="es" xmltv_id="13 de Panamá">Canal 13 de Panamá (Telemetro)</channel>
   <channel site="gatotv.com" site_id="fox_panama" lang="es" xmltv_id="Fox Sports PA">Canal Fox (Panamá)</channel>
+  <channel site="tv.movistar.co" site_id="lch5674" lang="es" xmltv_id="Love Nature">Love Nature</channel>
   <channel site="epgshare01.online" site_id="CO1#ESPN.co" lang="es" xmltv_id="Espn Colombia">ESPN</channel>
-  <channel site="directv.com.ar" site_id="1623#ESPNHD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1621.png" xmltv_id="Espn Arg">ESPN Argentina HD</channel>
-  <channel site="directv.com.uy" site_id="1177#ESP2HD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1622.png" xmltv_id="Espn 2 Sur">ESPN 2 Latin Sur HD</channel>
-  <channel site="directv.com.uy" site_id="1829#ESP3HD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1623.png" xmltv_id="Espn 3 Sur">ESPN 3 Sur HD</channel>
-  <channel site="directv.com.uy" site_id="1620#ESP4HD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1624.png" xmltv_id="Espn 4 Sur">ESPN 4 HD</channel>
-  <channel site="directv.com.ar" site_id="1605#FOXAHD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1605.png" xmltv_id="Fox Sports Arg">FOX Sports Argentina HD</channel>
-  <channel site="directv.com.ar" site_id="1963#FXS2HD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1608.png" xmltv_id="Fox Sports 2 Arg">FOX Sports 2 HD (ARG)</channel>
-  <channel site="directv.com.ar" site_id="1964#FXS3HD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1609.png" xmltv_id="Fox Sports 3 Arg">FOX Sports 3 HD (ARG)</channel>
+  <channel site="mi.tv" site_id="ar#espn" lang="es" xmltv_id="Espn Arg">ESPN</channel>
+  <channel site="mi.tv" site_id="co#espn-2" lang="es" xmltv_id="Espn 2 Sur">ESPN 2</channel>
+  <channel site="mi.tv" site_id="co#espn-3" lang="es" xmltv_id="Espn 3 Sur">ESPN 3</channel>
+  <channel site="tv.movistar.co" site_id="lch3867" lang="es" xmltv_id="Espn 4 Sur">ESPN 4</channel>
+  <channel site="tv.movistar.co" site_id="lch2743" lang="es" xmltv_id="Espn 5 Sur">ESPN 5</channel>
+  <channel site="tv.movistar.co" site_id="lch2726" lang="es" xmltv_id="Espn 6 Sur">ESPN 6 HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2729" lang="es" xmltv_id="Espn 7 Sur">ESPN 7 HD</channel>
+  <channel site="tv.movistar.co" site_id="lch2761" lang="es" xmltv_id="Win Sports">Win Sports</channel>
+  <channel site="tv.movistar.co" site_id="lch3972" lang="es" xmltv_id="Win Sports +">Win+Futbol</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-hd" lang="es" xmltv_id="FoxSports.ar@SD">FOX Sports HD</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-2" lang="es" xmltv_id="FoxSports2.ar@SD">FOX Sports 2</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-3" lang="es" xmltv_id="FoxSports3LatinAmerica.us@Panregional">FOX Sports 3</channel>
+  <channel site="epgshare01.online" site_id="DIRECTVSPORTS1#DSPORTS.(ARG).dtvsp" lang="en" xmltv_id="Dsports">DSPORTS (ARG)</channel>
+  <channel site="epgshare01.online" site_id="DIRECTVSPORTS1#DSPORTS.2.HD.dtvsp" lang="en" xmltv_id="Dsports 2">DSPORTS 2 HD</channel>
+  <channel site="epgshare01.online" site_id="DIRECTVSPORTS1#DSPORTS.+.HD.dtvsp" lang="en" xmltv_id="Dsports +">DSPORTS + HD</channel>
   <channel site="mi.tv" site_id="cl#cnn-chile" lang="es" xmltv_id="CNN Chile">CNN Chile</channel>
   <channel site="mi.tv" site_id="cl#chilevision" lang="es" xmltv_id="ChileVision.cl@SD">Chilevisión</channel>
   <channel site="mi.tv" site_id="cl#mega" lang="es" xmltv_id="Mega.cl@SD">Mega</channel>
@@ -125,9 +134,16 @@
   <channel site="tv.movistar.com.pe" site_id="lch5623" lang="es" xmltv_id="Clover">CLOVER</channel>
   <channel site="tv.movistar.com.pe" site_id="lch7216" lang="es" xmltv_id="L1 Max">L1MAX</channel>
   <channel site="watch.whaletvplus.com" site_id="584532704499467702" lang="es" xmltv_id="Pelimex">Pelimex</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/82808" lang="es" xmltv_id="A3Cine">A3CINE</channel>
   <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/35401" lang="es" xmltv_id="DePeli Plus">DEPELUS</channel>
+  <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/72449" lang="es" xmltv_id="Natgeo Mundo">NGMUNDO</channel>
   <channel site="directv.com" site_id="2ec64545-91c5-4f3a-9934-d9633962fe3b" lang="es" xmltv_id="Espn Deportes">ESPN Deportes HD</channel>
   <channel site="directv.com" site_id="45c68715-9c20-4897-9235-8ec996d2af97" lang="es" xmltv_id="Fox Deportes">FOX Deportes HD</channel>
   <channel site="gatotv.com" site_id="fox_centroamerica" lang="es" xmltv_id="Fox Plus">Canal FOX Centroamérica</channel>
   <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="CaracolTV.co@SD">Canal Caracol (Colombia)</channel>
-  </channels>
+  <channel site="programacion.tcc.com.uy" site_id="474" lang="es" xmltv_id="VTVPlus.uy@SD">VTV Plus HD</channel>
+  <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES400002P5" lang="es" xmltv_id="Cuéntame">Cuéntame cómo pasó</channel>
+  <channel site="i.mjh.nz" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-691d582984325d49bfa06ab2" lang="es" xmltv_id="Clasico Free">FreeTV Clásico</channel>
+  <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES500008IU" lang="es" xmltv_id="Free Clasico">FreeTV Clásico</channel>
+  <channel site="i.mjh.nz" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-67db3546d66f778a752f7eaa" lang="es" xmltv_id="PeliMex">PeliMex</channel>
+</channels>
