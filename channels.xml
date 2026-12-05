@@ -20,6 +20,7 @@
   <channel site="gatotv.com" site_id="cinemax_costa_rica" lang="es" xmltv_id="Cinemax CR">Canal Cinemax (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="comedy_central_costa_rica" lang="es" xmltv_id="Comedy Central CR">Canal Comedy Central (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="discovery_channel_costa_rica" lang="es" xmltv_id="Discovery Ch CR">Canal Discovery Channel (Costa Rica)</channel>
+  <channel site="mi.tv" site_id="cl#discovery" lang="es" xmltv_id="Discovery Ch Chile">Discovery Channel</channel>
   <channel site="gatotv.com" site_id="discovery_home_and_health_costa_rica" lang="es" xmltv_id="Discovery H&amp;H CR">Canal Discovery Home &amp; Health (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="investigation_discovery_costa_rica" lang="es" xmltv_id="Discovery ID CR">Canal Investigation Discovery (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="discovery_kids_costa_rica" lang="es" xmltv_id="Discovery Kids CR">Canal Discovery Kids (Costa Rica)</channel>
