@@ -44,6 +44,7 @@
   <channel site="gatotv.com" site_id="hbo_costa_rica" lang="es" xmltv_id="HBO CR">Canal HBO (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="history_costa_rica" lang="es" xmltv_id="History CR">Canal History (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="history_2_costa_rica" lang="es" xmltv_id="History 2 CR">Canal History 2 (Costa Rica)</channel>
+  <channel site="mi.tv" site_id="cl#history" lang="es" xmltv_id="History Chile">History</channel>
   <channel site="gatotv.com" site_id="las_estrellas_costa_rica" lang="es" xmltv_id="Las Estrellas CR">Canal Las Estrellas (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="lifetime_costa_rica" lang="es" xmltv_id="Lifetime CR">Canal Lifetime (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="mtv_costa_rica" lang="es" xmltv_id="MTV CR">Canal MTV (Costa Rica)</channel>
