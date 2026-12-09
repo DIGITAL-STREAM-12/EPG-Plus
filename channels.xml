@@ -13,7 +13,6 @@
   <channel site="gatotv.com" site_id="amc_series_costa_rica" lang="es" xmltv_id="AMC Series CR">Canal AMC Series (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="animal_planet_costa_rica" lang="es" xmltv_id="Animal Planet CR">Canal Animal Planet (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="axn_costa_rica" lang="es" xmltv_id="AXN CR">Canal AXN (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="boomerang_costa_rica" lang="es" xmltv_id="Boomerang">Canal Boomerang (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cartoon_network_costa_rica" lang="es" xmltv_id="Cartoon Network">Canal Cartoon Network (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cartoonito_costa_rica" lang="es" xmltv_id="Cartoonito CR">Canal Cartoonito (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cinecanal_costa_rica" lang="es" xmltv_id="Cinecanal CR">Canal Cinecanal (Costa Rica)</channel>
@@ -36,9 +35,6 @@
   <channel site="gatotv.com" site_id="espn_6_costa_rica" lang="es" xmltv_id="Espn 6 CR">Canal ESPN 6 (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="fox_costa_rica" lang="es" xmltv_id="Fox Sports CR">Canal Fox (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="fox_life_costa_rica" lang="es" xmltv_id="Fox Life CR">Canal Fox Life (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="fox_sports_costa_rica" lang="es" xmltv_id="Fox Sports Norte">Canal Fox Sports (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="fox_sports_2_costa_rica" lang="es" xmltv_id="Fox Sports 2 Norte">Canal Fox Sports 2 (Costa Rica)</channel>
-  <channel site="gatotv.com" site_id="fox_sports_3_costa_rica" lang="es" xmltv_id="Fox Sports 3 Norte">Canal Fox Sports 3 (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="fx_costa_rica" lang="es" xmltv_id="FX CR">Canal FX (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="golden_costa_rica" lang="es" xmltv_id="Golden CR">Canal Golden (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="hbo_costa_rica" lang="es" xmltv_id="HBO CR">Canal HBO (Costa Rica)</channel>
@@ -76,7 +72,6 @@
   <channel site="gatotv.com" site_id="fox_guatemala" lang="es" xmltv_id="Fox Sports GT">Canal Fox (Guatemala)</channel>
   <channel site="gatotv.com" site_id="antigua" lang="es" xmltv_id="CanalAntigua.gt@SD">Canal Antigua (Guatemala)</channel>
   <channel site="gatotv.com" site_id="guatevision" lang="es" xmltv_id="Guatevision.gt@SD">Canal Guatevisión</channel>
-  <channel site="gatotv.com" site_id="telecadena_7_y_4_honduras" lang="es" xmltv_id="Telecadena">Canal Telecadena 7 y 4 (Honduras)</channel>
   <channel site="gatotv.com" site_id="5_el_lider_honduras" lang="es" xmltv_id="5 de Honduras">Canal 5 El Líder (Honduras)</channel>
   <channel site="gatotv.com" site_id="11_de_honduras" lang="es" xmltv_id="11 de Honduras">Canal 11 de Honduras</channel>
   <channel site="gatotv.com" site_id="fox_honduras" lang="es" xmltv_id="Fox Sports HN">Canal Fox (Honduras)</channel>
@@ -134,7 +129,6 @@
   <channel site="siba.com.co" site_id="949" lang="es" xmltv_id="Inti">INTI HD</channel>
   <channel site="tv.movistar.com.pe" site_id="lch5623" lang="es" xmltv_id="Clover">CLOVER</channel>
   <channel site="tv.movistar.com.pe" site_id="lch7216" lang="es" xmltv_id="L1 Max">L1MAX</channel>
-  <channel site="watch.whaletvplus.com" site_id="584532704499467702" lang="es" xmltv_id="Pelimex">Pelimex</channel>
   <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/82808" lang="es" xmltv_id="A3Cine">A3CINE</channel>
   <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/35401" lang="es" xmltv_id="DePeli Plus">DEPELUS</channel>
   <channel site="zap2it.com" site_id="X/USA-DITV-DEFAULT/DITV/USA/12084/72449" lang="es" xmltv_id="Natgeo Mundo">NGMUNDO</channel>
@@ -144,7 +138,5 @@
   <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="CaracolTV.co@SD">Canal Caracol (Colombia)</channel>
   <channel site="programacion.tcc.com.uy" site_id="474" lang="es" xmltv_id="VTVPlus.uy@SD">VTV Plus HD</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES400002P5" lang="es" xmltv_id="Cuéntame">Cuéntame cómo pasó</channel>
-  <channel site="i.mjh.nz" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-691d582984325d49bfa06ab2" lang="es" xmltv_id="Clasico Free">FreeTV Clásico</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES500008IU" lang="es" xmltv_id="Free Clasico">FreeTV Clásico</channel>
-  <channel site="i.mjh.nz" site_id="Plex/mx#608049aefa2b8ae93c2c3a63-67db3546d66f778a752f7eaa" lang="es" xmltv_id="PeliMex">PeliMex</channel>
-</channels>
+  </channels>
