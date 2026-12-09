@@ -112,9 +112,9 @@
   <channel site="mi.tv" site_id="ar#fox-sports-hd" lang="es" xmltv_id="FoxSports.ar@SD">FOX Sports HD</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-2" lang="es" xmltv_id="FoxSports2.ar@SD">FOX Sports 2</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-3" lang="es" xmltv_id="FoxSports3LatinAmerica.us@Panregional">FOX Sports 3</channel>
-  <channel site="epgshare01.online" site_id="DIRECTVSPORTS1#DSPORTS.(ARG).dtvsp" lang="en" xmltv_id="Dsports">DSPORTS (ARG)</channel>
-  <channel site="epgshare01.online" site_id="DIRECTVSPORTS1#DSPORTS.2.HD.dtvsp" lang="en" xmltv_id="Dsports 2">DSPORTS 2 HD</channel>
-  <channel site="epgshare01.online" site_id="DIRECTVSPORTS1#DSPORTS.+.HD.dtvsp" lang="en" xmltv_id="Dsports +">DSPORTS + HD</channel>
+  <channel site="directv.com.uy" site_id="3125#DTSA" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/610.png" xmltv_id="Dsports">DSPORTS (ARG)</channel>
+  <channel site="directv.com.uy" site_id="612#DTS2" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/612.png" xmltv_id="Dsports 2">DSPORTS 2</channel>
+  <channel site="directv.com.uy" site_id="179#DTS+" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/613.png" xmltv_id="Dsports +">DSPORTS +</channel>
   <channel site="mi.tv" site_id="cl#cnn-chile" lang="es" xmltv_id="CNN Chile">CNN Chile</channel>
   <channel site="mi.tv" site_id="cl#chilevision" lang="es" xmltv_id="ChileVision.cl@SD">Chilevisión</channel>
   <channel site="mi.tv" site_id="cl#mega" lang="es" xmltv_id="Mega.cl@SD">Mega</channel>
