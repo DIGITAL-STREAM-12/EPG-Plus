@@ -139,8 +139,8 @@
   <channel site="programacion.tcc.com.uy" site_id="474" lang="es" xmltv_id="VTVPlus.uy@SD">VTV Plus HD</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES400002P5" lang="es" xmltv_id="Cuéntame">Cuéntame cómo pasó</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES500008IU" lang="es" xmltv_id="Free Clasico">FreeTV Clásico</channel>
-  <channel site="xumo.tv" site_id="250#99951120" lang="en" xmltv_id="Filmex.mx@SD">FILMEX</channel>
-  <channel site="xumo.tv" site_id="250#99981121" lang="en" xmltv_id="FilmexClasico.mx@SD">FILMEX CLASICO</channel>
-  <channel site="xumo.tv" site_id="250#99951367" lang="en" xmltv_id="Canela Clasicos">Canela.TV Clasicos</channel>
-  <channel site="xumo.tv" site_id="250#99951459" lang="en" xmltv_id="Telemundo Dep.">Telemundo Deportes Ahora</channel>
+  <channel site="xumo.tv" site_id="250#99951120" lang="es" xmltv_id="Filmex.mx@SD">FILMEX</channel>
+  <channel site="xumo.tv" site_id="250#99981121" lang="es" xmltv_id="FilmexClasico.mx@SD">FILMEX CLASICO</channel>
+  <channel site="xumo.tv" site_id="250#99951367" lang="es" xmltv_id="Canela Clasicos">Canela.TV Clasicos</channel>
+  <channel site="xumo.tv" site_id="250#99951459" lang="es" xmltv_id="Telemundo Dep.">Telemundo Deportes Ahora</channel>
   </channels>
