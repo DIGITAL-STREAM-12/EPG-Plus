@@ -38,6 +38,13 @@
   <channel site="gatotv.com" site_id="fx_costa_rica" lang="es" xmltv_id="FX CR">Canal FX (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="golden_costa_rica" lang="es" xmltv_id="Golden CR">Canal Golden (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="hbo_costa_rica" lang="es" xmltv_id="HBO CR">Canal HBO (Costa Rica)</channel>
+  <channel site="reportv.com.ar" site_id="2127" lang="es" xmltv_id="HBO2LatinAmerica.us@SD">HBO 2</channel>
+  <channel site="reportv.com.ar" site_id="2165" lang="es" xmltv_id="HBOPlusLatinAmerica.us@SD">HBO PLUS</channel>
+  <channel site="reportv.com.ar" site_id="335" lang="es" xmltv_id="HBOFamilyLatinAmerica.us@SD">HBO FAMILY</channel>
+  <channel site="reportv.com.ar" site_id="1348" lang="es" xmltv_id="HBOMundiLatinAmerica.us@SD">HBO MUNDI</channel>
+  <channel site="reportv.com.ar" site_id="3422" lang="es" xmltv_id="HBOPopLatinAmerica.us@SD">HBO POP PANAMERICANO</channel>
+  <channel site="reportv.com.ar" site_id="500" lang="es" xmltv_id="HBOSignatureLatinAmerica.us@SD">HBO SIGNATURE</channel>
+  <channel site="reportv.com.ar" site_id="334" lang="es" xmltv_id="HBOXtremeLatinAmerica.us@SD">HBO XTREME</channel>
   <channel site="gatotv.com" site_id="history_costa_rica" lang="es" xmltv_id="History CR">Canal History (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="history_2_costa_rica" lang="es" xmltv_id="History 2 CR">Canal History 2 (Costa Rica)</channel>
   <channel site="mi.tv" site_id="cl#history" lang="es" xmltv_id="History Chile">History</channel>
@@ -143,4 +150,7 @@
   <channel site="xumo.tv" site_id="250#99981121" lang="es" xmltv_id="FilmexClasico.mx@SD">FILMEX CLASICO</channel>
   <channel site="xumo.tv" site_id="250#99951367" lang="es" xmltv_id="Canela Clasicos">Canela.TV Clasicos</channel>
   <channel site="xumo.tv" site_id="250#99951459" lang="es" xmltv_id="Telemundo Dep.">Telemundo Deportes Ahora</channel>
+  <channel site="mi.tv" site_id="mx#fox-sports" lang="es" xmltv_id="Fox Sports Norte">FOX Sports</channel>
+  <channel site="mi.tv" site_id="mx#fox-sports-2" lang="es" xmltv_id="Fox Sports 2 Norte">FOX Sports 2</channel>
+  <channel site="mi.tv" site_id="mx#fox-sports-3" lang="es" xmltv_id="Fox Sports 3 Norte">FOX Sports 3</channel>
   </channels>
