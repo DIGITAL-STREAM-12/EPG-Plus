@@ -142,7 +142,7 @@
   <channel site="directv.com" site_id="2ec64545-91c5-4f3a-9934-d9633962fe3b" lang="es" xmltv_id="Espn Deportes">ESPN Deportes HD</channel>
   <channel site="directv.com" site_id="45c68715-9c20-4897-9235-8ec996d2af97" lang="es" xmltv_id="Fox Deportes">FOX Deportes HD</channel>
   <channel site="gatotv.com" site_id="fox_centroamerica" lang="es" xmltv_id="Fox Plus">Canal FOX Centroamérica</channel>
-  <channel site="gatotv.com" site_id="caracol_colombia" lang="es" xmltv_id="CaracolTV.co@SD">Canal Caracol (Colombia)</channel>
+  <channel site="tv.movistar.co" site_id="lch2713" lang="es" xmltv_id="Caracol">Caracol</channel>
   <channel site="programacion.tcc.com.uy" site_id="474" lang="es" xmltv_id="VTVPlus.uy@SD">VTV Plus HD</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES400002P5" lang="es" xmltv_id="Cuéntame">Cuéntame cómo pasó</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES500008IU" lang="es" xmltv_id="Free Clasico">FreeTV Clásico</channel>
