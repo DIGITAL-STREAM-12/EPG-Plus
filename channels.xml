@@ -153,4 +153,5 @@
   <channel site="mi.tv" site_id="mx#fox-sports" lang="es" xmltv_id="Fox Sports Norte">FOX Sports</channel>
   <channel site="mi.tv" site_id="mx#fox-sports-2" lang="es" xmltv_id="Fox Sports 2 Norte">FOX Sports 2</channel>
   <channel site="mi.tv" site_id="mx#fox-sports-3" lang="es" xmltv_id="Fox Sports 3 Norte">FOX Sports 3</channel>
+  <channel site="xumo.tv" site_id="150#99991204" lang="es" xmltv_id="JustforLaughsGags.us@SD">Just for Laughs Gags</channel>
   </channels>
