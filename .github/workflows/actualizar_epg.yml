@@ -26,6 +26,55 @@ jobs:
           cd /tmp/iptv-epg
           npm install
 
+      - name: Corregir zona horaria de gatotv.com
+        run: |
+          cat << 'EOF' > /tmp/patch_gatotv.js
+          const fs = require('fs');
+          const file = '/tmp/iptv-epg/sites/gatotv.com/gatotv.com.config.js';
+          let code = fs.readFileSync(file, 'utf8');
+
+          const newParser = `parser({ content, date }) {
+            let programs = []
+            const items = parseItems(content)
+            const offsetMatch = content.match(/utcOffset:\\s*([+-]?\\d+)/)
+            const siteOffset = offsetMatch ? Number(offsetMatch[1]) : -5
+            let curDate = date
+            let prevStart = null
+            items.forEach((item, i) => {
+              const $item = cheerio.load(item)
+              const startTime = $item('td:nth-child(1) > div > time').attr('datetime')
+              const stopTime = $item('td:nth-child(2) > div > time').attr('datetime')
+              if (!startTime || !stopTime) return
+              if (i === 0 && startTime >= '18:00') {
+                curDate = curDate.subtract(1, 'day')
+              }
+              let start = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${startTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+              if (prevStart && start.isBefore(prevStart)) {
+                curDate = curDate.add(1, 'day')
+                start = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${startTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+              }
+              let stop = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${stopTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+              if (stop.isBefore(start)) {
+                curDate = curDate.add(1, 'day')
+                stop = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${stopTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+              }
+              prevStart = start
+              programs.push({
+                title: parseTitle($item),
+                description: parseDescription($item),
+                image: parseImage($item),
+                start,
+                stop
+              })
+            })
+            return programs
+          }`;
+
+          code = code.replace(/parser\(\{ content, date \}\) \{[\s\S]*?\n  \},\n  async channels/, newParser + ',\n  async channels');
+          fs.writeFileSync(file, code, 'utf8');
+          EOF
+          node /tmp/patch_gatotv.js
+
       - name: Descargar EPG personalizado
         run: |
           cd /tmp/iptv-epg
