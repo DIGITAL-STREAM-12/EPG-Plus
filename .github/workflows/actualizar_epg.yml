@@ -31,7 +31,7 @@ jobs:
           cat << 'EOF' > /tmp/patch_gatotv.js
           const fs = require('fs');
           const file = '/tmp/iptv-epg/sites/gatotv.com/gatotv.com.config.js';
-          let code = fs.readFileSync(file, 'utf8');
+          const code = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 
           const newParser = `parser({ content, date }) {
             let programs = []
@@ -45,18 +45,18 @@ jobs:
               const startTime = $item('td:nth-child(1) > div > time').attr('datetime')
               const stopTime = $item('td:nth-child(2) > div > time').attr('datetime')
               if (!startTime || !stopTime) return
-              if (i === 0 && startTime >= '18:00') {
+              if (i === 0 && parseInt(startTime.split(':')[0], 10) >= 18) {
                 curDate = curDate.subtract(1, 'day')
               }
-              let start = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${startTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+              let start = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${startTime}\`).subtract(siteOffset, 'hour')
               if (prevStart && start.isBefore(prevStart)) {
                 curDate = curDate.add(1, 'day')
-                start = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${startTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+                start = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${startTime}\`).subtract(siteOffset, 'hour')
               }
-              let stop = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${stopTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+              let stop = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${stopTime}\`).subtract(siteOffset, 'hour')
               if (stop.isBefore(start)) {
                 curDate = curDate.add(1, 'day')
-                stop = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${stopTime}\`, 'YYYY-MM-DD HH:mm').subtract(siteOffset, 'hour')
+                stop = dayjs.utc(\`\${curDate.format('YYYY-MM-DD')} \${stopTime}\`).subtract(siteOffset, 'hour')
               }
               prevStart = start
               programs.push({
@@ -70,8 +70,17 @@ jobs:
             return programs
           }`;
 
-          code = code.replace(/parser\(\{ content, date \}\) \{[\s\S]*?\n  \},\n  async channels/, newParser + ',\n  async channels');
-          fs.writeFileSync(file, code, 'utf8');
+          const updated = code.replace(
+            /parser\(\{ content, date \}\) \{[\s\S]*?\n  \},\n  async channels/,
+            newParser + ',\n  async channels'
+          );
+
+          if (updated === code) {
+            throw new Error('No se pudo aplicar el parche en gatotv.com.config.js');
+          }
+
+          fs.writeFileSync(file, updated, 'utf8');
+          console.log('Parche aplicado correctamente en gatotv.com.config.js');
           EOF
           node /tmp/patch_gatotv.js
 
