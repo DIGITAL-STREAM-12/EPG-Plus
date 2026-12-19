@@ -154,4 +154,55 @@
   <channel site="mi.tv" site_id="mx#fox-sports-2" lang="es" xmltv_id="Fox Sports 2 Norte">FOX Sports 2</channel>
   <channel site="mi.tv" site_id="mx#fox-sports-3" lang="es" xmltv_id="Fox Sports 3 Norte">FOX Sports 3</channel>
   <channel site="xumo.tv" site_id="150#99991204" lang="es" xmltv_id="JustforLaughsGags.us@SD">Just for Laughs Gags</channel>
+  <channel site="tvpassport.com" site_id="cnn-espanol/2096" lang="en" xmltv_id="CNN Español">CNN Español</channel>
+  <channel site="tvpassport.com" site_id="discovery-en-espanol/2073" lang="en" xmltv_id="Disc. en Español">Discovery en Espanol</channel>
+  <channel site="tvpassport.com" site_id="discovery-familia/6551" lang="en" xmltv_id="Disc. Familia">Discovery Familia</channel>
+  <channel site="tvpassport.com" site_id="discovery-home--health-caribbean--spanish/34301" lang="en" xmltv_id="Discovery Home &amp; Health">Discovery Home &amp; Health Caribbean - Spanish</channel>
+  <channel site="tvpassport.com" site_id="history-channel-espanol-hd/30994" lang="en" xmltv_id="History en Español">History Channel Espanol HD</channel>
+  <channel site="tvpassport.com" site_id="espn-deportes/2108" lang="en" xmltv_id="Espn Deportes">ESPN Deportes</channel>
+  <channel site="tvpassport.com" site_id="fox-deportes/1827" lang="en" xmltv_id="FoxDeportes.us@SD">Fox Deportes</channel>
+  <channel site="tvpassport.com" site_id="espn-mexico-214a/35922" lang="en" xmltv_id="Espn Mexico">ESPN Mexico (214A)</channel>
+  <channel site="tvpassport.com" site_id="disney-junior-latin-america--north/34302" lang="en" xmltv_id="Disney Jr">Disney Junior Latin America - North</channel>
+  <channel site="tvpassport.com" site_id="disney-latin-america/9954" lang="en" xmltv_id="Disney Channel">Disney Latin America</channel>
+  <channel site="tvpassport.com" site_id="comedy-central-latinoamerica/36830" lang="en" xmltv_id="Comedy Central">Comedy Central Latinoamérica</channel>
+  <channel site="tvpassport.com" site_id="cine-mexicano/4469" lang="en" xmltv_id="Cine Mexicano">Cine Mexicano</channel>
+  <channel site="tvpassport.com" site_id="cinelatino-latin-america/33218" lang="en" xmltv_id="Cine Latino">Cinelatino Latin America</channel>
+  <channel site="tvpassport.com" site_id="cinecanal/33272" lang="en" xmltv_id="Cinecanal">Cinecanal</channel>
+  <channel site="tvpassport.com" site_id="cinemax-pan-america/32696" lang="en" xmltv_id="Cinemax">Cinemax Pan-America</channel>
+  <channel site="tvpassport.com" site_id="ae-latin-america--andes/34319" lang="en" xmltv_id="A&amp;E">A&amp;E Latin America - Andes</channel>
+  <channel site="tvpassport.com" site_id="amc--latin-america/34308" lang="en" xmltv_id="AMC">AMC - Latin America</channel>
+  <channel site="tvpassport.com" site_id="antena-3-internacional/14393" lang="en" xmltv_id="Antena 3 Int.">Antena 3 Internacional</channel>
+  <channel site="tvpassport.com" site_id="atres-series/14974" lang="en" xmltv_id="Atres Series">Atres Series</channel>
+  <channel site="tvpassport.com" site_id="azteca-7/30990" lang="en" xmltv_id="Azteca 7">Azteca 7</channel>
+  <channel site="tvpassport.com" site_id="canal-3-guatemala/8636" lang="en" xmltv_id="3 de Guate">Canal 3 Guatemala</channel>
+  <channel site="tvpassport.com" site_id="canal-5-xhgc-mexico-city-mx/30991" lang="en" xmltv_id="Canal 5 Mx">Canal 5 (XHGC) Mexico City, MX</channel>
+  <channel site="tvpassport.com" site_id="canal-sony/31002" lang="en" xmltv_id="Sony Ch">Canal Sony</channel>
+  <channel site="tvpassport.com" site_id="caracol-tv-internacional/4561" lang="en" xmltv_id="Caracol Int.">Caracol TV Internacional</channel>
+  <channel site="tvpassport.com" site_id="claro-sports/32699" lang="en" xmltv_id="Claro Sports">Claro Sports</channel>
+  <channel site="tvpassport.com" site_id="lifetime-latin-america/34307" lang="en" xmltv_id="">Lifetime Latin America</channel>
+  <channel site="tvpassport.com" site_id="e-latin-america--andes/4883" lang="en" xmltv_id="E! Latin">E! Latin America - Andes</channel>
+  <channel site="tvpassport.com" site_id="fx-networks-latin-america--col/34343" lang="en" xmltv_id="FX">FX Networks Latin America - COL</channel>
+  <channel site="tvpassport.com" site_id="hbo-family-panamericano--spanish/32933" lang="en" xmltv_id="HBO Family">HBO Family Panamericano - Spanish</channel>
+  <channel site="tvpassport.com" site_id="hbo-plus-latin-pan-am/33342" lang="en" xmltv_id="HBO Plus">HBO Plus Latin Pan-Am</channel>
+  <channel site="tvpassport.com" site_id="history-2-latin-america/34303" lang="en" xmltv_id="History 2">History 2 Latin America</channel>
+  <channel site="tvpassport.com" site_id="hola-tv/18868" lang="en" xmltv_id="Hola TV">Hola TV</channel>
+  <channel site="tvpassport.com" site_id="htv-latinoamerica/20023" lang="en" xmltv_id="HTV">HTV Latinoamérica</channel>
+  <channel site="tvpassport.com" site_id="national-geographic-mundo/9577" lang="en" xmltv_id="Natgeo Mundo">National Geographic Mundo</channel>
+  <channel site="tvpassport.com" site_id="nbc-universo--west/33060" lang="en" xmltv_id="NBC Universo">NBC Universo - West</channel>
+  <channel site="tvpassport.com" site_id="rcn-novelas/19872" lang="en" xmltv_id="Rcn Novel">RCN Novelas</channel>
+  <channel site="tvpassport.com" site_id="rcn-nuestra-tele/4615" lang="en" xmltv_id="Rcn Nuestra Tele">RCN Nuestra Tele</channel>
+  <channel site="tvpassport.com" site_id="star-latin-america--centroamerica/33347" lang="en" xmltv_id="Star Ch">Star Latin America - Centroamerica</channel>
+  <channel site="tvpassport.com" site_id="studio-universal/33591" lang="en" xmltv_id="Studio Universal">Studio Universal</channel>
+  <channel site="tvpassport.com" site_id="telemundo-internacional--latam/34317" lang="en" xmltv_id="Telemundo Int.">Telemundo Internacional - LatAm</channel>
+  <channel site="tvpassport.com" site_id="tlc-latin-america--spanish/31685" lang="en" xmltv_id="TLC">TLC Latin America - Spanish</channel>
+  <channel site="tvpassport.com" site_id="tnt-latin-america/8371" lang="en" xmltv_id="TNT">TNT Latin America</channel>
+  <channel site="tvpassport.com" site_id="tnt-series-spanish/32918" lang="en" xmltv_id="TNT Series">TNT Series Spanish</channel>
+  <channel site="tvpassport.com" site_id="tudn/11145" lang="en" xmltv_id="Tudn Usa">TUDN</channel>
+  <channel site="tvpassport.com" site_id="turner-classic-movies-latin-america/32859" lang="en" xmltv_id="TCM">Turner Classic Movies Latin America</channel>
+  <channel site="tvpassport.com" site_id="tve-america/33227" lang="en" xmltv_id="Tve">TVE America</channel>
+  <channel site="tvpassport.com" site_id="unimas--network-central/11523" lang="en" xmltv_id="Unimás">UniMás - Network Central</channel>
+  <channel site="tvpassport.com" site_id="universal-tv-latam/9957" lang="en" xmltv_id="Universal TV">Universal TV (LatAm)</channel>
+  <channel site="tvpassport.com" site_id="univision-telenovelas/15013" lang="en" xmltv_id="Univision Tlnovelas">Univision Telenovelas</channel>
+  <channel site="tvpassport.com" site_id="video-rola/3082" lang="en" xmltv_id="Video Rola">Video Rola</channel>
+  <channel site="tvpassport.com" site_id="warner-channel--mexico/33588" lang="en" xmltv_id="Warner">Warner Channel - Mexico</channel>
   </channels>
