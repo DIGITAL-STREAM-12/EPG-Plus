@@ -164,7 +164,7 @@
   <channel site="tvpassport.com" site_id="espn-mexico-214a/35922" lang="en" xmltv_id="Espn Mexico">ESPN Mexico (214A)</channel>
   <channel site="tvpassport.com" site_id="disney-junior-latin-america--north/34302" lang="en" xmltv_id="Disney Jr">Disney Junior Latin America - North</channel>
   <channel site="tvpassport.com" site_id="disney-latin-america/9954" lang="en" xmltv_id="Disney Channel">Disney Latin America</channel>
-  <channel site="tvpassport.com" site_id="comedy-central-latinoamerica/36830" lang="en" xmltv_id="Comedy Central">Comedy Central Latinoamérica</channel>
+  <channel site="tvpassport.com" site_id="comedy-central-latinoamerica/36830" lang="es" xmltv_id="Comedy Central">Comedy Central Latinoamérica</channel>
   <channel site="tvpassport.com" site_id="cine-mexicano/4469" lang="en" xmltv_id="Cine Mexicano">Cine Mexicano</channel>
   <channel site="tvpassport.com" site_id="cinelatino-latin-america/33218" lang="en" xmltv_id="Cine Latino">Cinelatino Latin America</channel>
   <channel site="tvpassport.com" site_id="cinecanal/33272" lang="en" xmltv_id="Cinecanal">Cinecanal</channel>
