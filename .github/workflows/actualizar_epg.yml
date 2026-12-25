@@ -84,11 +84,93 @@ jobs:
           EOF
           node /tmp/patch_gatotv.js
 
+      - name: Sincronizar IDs de xumo.tv en copia temporal de channels.xml
+        run: |
+          python3 - <<'EOF'
+          import os
+          import re
+          import unicodedata
+          import xml.etree.ElementTree as ET
+
+          def norm(text):
+              text = (text or "").strip().lower()
+              text = unicodedata.normalize("NFKD", text)
+              text = "".join(c for c in text if not unicodedata.combining(c))
+              return re.sub(r"[^a-z0-9]+", " ", text).strip()
+
+          xumo_file = "/tmp/iptv-epg/sites/xumo.tv/xumo.tv.channels.xml"
+          src_channels = os.path.join(os.environ["GITHUB_WORKSPACE"], "channels.xml")
+          dst_channels = "/tmp/channels.xml"
+
+          xumo_root = ET.parse(xumo_file).getroot()
+          by_site_id = {}
+          by_num_id = {}
+          by_xmltv = {}
+          by_name = {}
+
+          print("=== Coincidencias de 'filmex' en xumo.tv.channels.xml ===")
+          found_filmex = False
+          for ch in xumo_root.findall("channel"):
+              sid = (ch.get("site_id") or "").strip()
+              lang = (ch.get("lang") or "").strip()
+              xid = (ch.get("xmltv_id") or "").strip()
+              name = (ch.text or "").strip()
+              entry = (sid, lang, xid, name)
+
+              if sid:
+                  by_site_id[sid] = entry
+                  num = sid.split("#", 1)[1] if "#" in sid else sid
+                  by_num_id.setdefault(num, entry)
+              if xid:
+                  by_xmltv.setdefault(xid.lower(), entry)
+              if name:
+                  by_name.setdefault(norm(name), entry)
+
+              if "filmex" in name.lower() or "filmex" in xid.lower():
+                  found_filmex = True
+                  print(f"  {ET.tostring(ch, encoding='unicode').strip()}")
+          if not found_filmex:
+              print("::warning::No se encontró ningún canal 'filmex' en xumo.tv.channels.xml")
+
+          tree = ET.parse(src_channels)
+          root = tree.getroot()
+
+          print("=== Revisión de canales xumo.tv en channels.xml ===")
+          for ch in root.findall("channel"):
+              if ch.get("site") != "xumo.tv":
+                  continue
+              old_sid = (ch.get("site_id") or "").strip()
+              old_lang = (ch.get("lang") or "").strip()
+              xid = (ch.get("xmltv_id") or "").strip()
+              name = (ch.text or "").strip()
+              num = old_sid.split("#", 1)[1] if "#" in old_sid else old_sid
+
+              match = (
+                  by_site_id.get(old_sid)
+                  or by_num_id.get(num)
+                  or by_xmltv.get(xid.lower())
+                  or by_name.get(norm(name))
+              )
+              if match:
+                  new_sid, new_lang, _, matched_name = match
+                  if old_sid != new_sid or (new_lang and old_lang != new_lang):
+                      print(f"  ACTUALIZADO '{name}': site_id {old_sid} -> {new_sid}, lang {old_lang} -> {new_lang} (oficial: '{matched_name}')")
+                      ch.set("site_id", new_sid)
+                      if new_lang:
+                          ch.set("lang", new_lang)
+                  else:
+                      print(f"  OK '{name}': site_id={old_sid}, lang={old_lang}")
+              else:
+                  print(f"::warning::Sin coincidencia en xumo.tv.channels.xml para '{name}' (site_id={old_sid}, xmltv_id={xid})")
+
+          tree.write(dst_channels, encoding="utf-8", xml_declaration=True)
+          EOF
+
       - name: Descargar EPG personalizado
         run: |
           cd /tmp/iptv-epg
           npm run grab -- \
-            --channels="${GITHUB_WORKSPACE}/channels.xml" \
+            --channels="/tmp/channels.xml" \
             --output="${GITHUB_WORKSPACE}/epg.xml" \
             --days=3 \
             --maxConnections=2 \
@@ -114,6 +196,28 @@ jobs:
 
           ET.indent(tree, space="  ")
           tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
+          EOF
+
+      - name: Diagnosticar canales de xumo.tv en epg.xml
+        run: |
+          python3 - <<'EOF'
+          import xml.etree.ElementTree as ET
+          from collections import Counter
+
+          src = ET.parse("/tmp/channels.xml").getroot()
+          epg = ET.parse("epg.xml").getroot()
+          counts = Counter(p.get("channel") for p in epg.findall("programme"))
+
+          print("=== Programas generados para canales xumo.tv ===")
+          for ch in src.findall("channel"):
+              if ch.get("site") != "xumo.tv":
+                  continue
+              xid = ch.get("xmltv_id") or ""
+              name = (ch.text or "").strip()
+              n = counts.get(xid, 0)
+              print(f"  {name} ({xid}): {n} programas")
+              if n == 0:
+                  print(f"::warning::0 programas generados para {name} ({xid})")
           EOF
 
       - name: Verificar y publicar epg.xml
