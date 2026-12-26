@@ -36,6 +36,7 @@
   <channel site="gatotv.com" site_id="fx_costa_rica" lang="es" xmltv_id="FX CR">Canal FX (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="golden_costa_rica" lang="es" xmltv_id="Golden CR">Canal Golden (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="hbo_costa_rica" lang="es" xmltv_id="HBO CR">Canal HBO (Costa Rica)</channel>
+  <channel site="mi.tv" site_id="co#hbo-hd-este" lang="es" xmltv_id="HBOLatinAmerica.us@SD">HBO HD</channel>
   <channel site="reportv.com.ar" site_id="2127" lang="es" xmltv_id="HBO2LatinAmerica.us@SD">HBO 2</channel>
   <channel site="reportv.com.ar" site_id="2165" lang="es" xmltv_id="HBOPlusLatinAmerica.us@SD">HBO PLUS</channel>
   <channel site="reportv.com.ar" site_id="335" lang="es" xmltv_id="HBOFamilyLatinAmerica.us@SD">HBO FAMILY</channel>
@@ -203,4 +204,16 @@
   <channel site="tvpassport.com" site_id="univision-telenovelas/15013" lang="en" xmltv_id="Univision Tlnovelas">Univision Telenovelas</channel>
   <channel site="tvpassport.com" site_id="video-rola/3082" lang="en" xmltv_id="Video Rola">Video Rola</channel>
   <channel site="tvpassport.com" site_id="warner-channel--mexico/33588" lang="en" xmltv_id="Warner">Warner Channel - Mexico</channel>
+  <channel site="directv.com" site_id="851e06c6-a83a-4d33-a19d-bb726a9a955f" lang="en" xmltv_id="Galavision">Galavision HD</channel>
+  <channel site="directv.com.uy" site_id="215#CMDY" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/215.png" xmltv_id="ComedyCentralLatinAmerica.us@Panregional">Comedy Central</channel>
+  <channel site="directv.com.uy" site_id="238#VLVR" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/238.png" xmltv_id="Volver">Volver</channel>
+  <channel site="directv.com.uy" site_id="623#ESPN" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/621.png" xmltv_id="Espn Arg">ESPN Argentina SD</channel>
+  <channel site="directv.com.uy" site_id="1510#PRMTHD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1510.png" xmltv_id="Paramount">Paramount Network HD</channel>
+  <channel site="directv.com.uy" site_id="1738#DISWHD" lang="es" logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1738.png" xmltv_id="DiscoveryWorld.us@LatinAmerica">Discovery World HD</channel>
+  <channel site="mi.tv" site_id="co#caracol-novelas" lang="es" xmltv_id="Novelas Caracol">Novelas Caracol</channel>
+  <channel site="mi.tv" site_id="cl#az-cinema" lang="es" xmltv_id="AzCinema.mx@SD">Az Cinema</channel>
+  <channel site="mi.tv" site_id="cl#europa-europa" lang="es" xmltv_id="Europa">Europa Europa</channel>
+  <channel site="mi.tv" site_id="cl#la-red" lang="es" xmltv_id="LaRed.cl@SD">La Red</channel>
+  <channel site="mi.tv" site_id="cl#unicable" lang="es" xmltv_id="Unicable.mx@SD">Unicable</channel>
+  <channel site="mi.tv" site_id="cl#warner" lang="es" xmltv_id="WarnerChannel.us@Panregional">Warner Channel</channel>
   </channels>
