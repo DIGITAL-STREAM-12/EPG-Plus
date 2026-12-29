@@ -15,10 +15,12 @@
   <channel site="gatotv.com" site_id="axn_costa_rica" lang="es" xmltv_id="AXN CR">Canal AXN (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cartoon_network_costa_rica" lang="es" xmltv_id="Cartoon Network">Canal Cartoon Network (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="cartoonito_costa_rica" lang="es" xmltv_id="Cartoonito CR">Canal Cartoonito (Costa Rica)</channel>
+  <channel site="mi.tv" site_id="co#comedy-central-hd" lang="es" xmltv_id="ComedyCentralLatinAmerica.us@Panregional">Comedy Central HD</channel>
   <channel site="gatotv.com" site_id="comedy_central_costa_rica" lang="es" xmltv_id="Comedy Central CR">Canal Comedy Central (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="discovery_channel_costa_rica" lang="es" xmltv_id="Discovery Ch CR">Canal Discovery Channel (Costa Rica)</channel>
   <channel site="mi.tv" site_id="cl#discovery" lang="es" xmltv_id="Discovery Ch Chile">Discovery Channel</channel>
   <channel site="gatotv.com" site_id="discovery_home_and_health_costa_rica" lang="es" xmltv_id="Discovery H&amp;H CR">Canal Discovery Home &amp; Health (Costa Rica)</channel>
+  <channel site="mi.tv" site_id="co#discovery-id-hd" lang="es" xmltv_id="InvestigationDiscoveryLatinAmerica.us@Panregional">Investigation Discovery HD</channel>
   <channel site="gatotv.com" site_id="investigation_discovery_costa_rica" lang="es" xmltv_id="Discovery ID CR">Canal Investigation Discovery (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="discovery_kids_costa_rica" lang="es" xmltv_id="Discovery Kids CR">Canal Discovery Kids (Costa Rica)</channel>
   <channel site="gatotv.com" site_id="disney_channel_costa_rica" lang="es" xmltv_id="Disney Ch CR">Canal Disney Channel (Costa Rica)</channel>
@@ -141,7 +143,7 @@
   <channel site="directv.com" site_id="2ec64545-91c5-4f3a-9934-d9633962fe3b" lang="es" xmltv_id="Espn Deportes">ESPN Deportes HD</channel>
   <channel site="directv.com" site_id="45c68715-9c20-4897-9235-8ec996d2af97" lang="es" xmltv_id="Fox Deportes">FOX Deportes HD</channel>
   <channel site="gatotv.com" site_id="fox_centroamerica" lang="es" xmltv_id="Fox Plus">Canal FOX Centroamérica</channel>
-  <channel site="tv.movistar.co" site_id="lch2713" lang="es" xmltv_id="Caracol">Caracol</channel>
+  <channel site="mi.tv" site_id="co#caracol" lang="es" xmltv_id="CaracolTV.co@SD">Caracol</channel>
   <channel site="programacion.tcc.com.uy" site_id="474" lang="es" xmltv_id="VTVPlus.uy@SD">VTV Plus HD</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES400002P5" lang="es" xmltv_id="Cuéntame">Cuéntame cómo pasó</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/es#ES500008IU" lang="es" xmltv_id="Free Clasico">FreeTV Clásico</channel>
@@ -163,7 +165,6 @@
   <channel site="tvpassport.com" site_id="espn-mexico-214a/35922" lang="en" xmltv_id="Espn Mexico">ESPN Mexico (214A)</channel>
   <channel site="tvpassport.com" site_id="disney-junior-latin-america--north/34302" lang="en" xmltv_id="Disney Jr">Disney Junior Latin America - North</channel>
   <channel site="tvpassport.com" site_id="disney-latin-america/9954" lang="en" xmltv_id="Disney Channel">Disney Latin America</channel>
-  <channel site="tvpassport.com" site_id="comedy-central-latinoamerica/36830" lang="es" xmltv_id="Comedy Central">Comedy Central Latinoamérica</channel>
   <channel site="tvpassport.com" site_id="cine-mexicano/4469" lang="en" xmltv_id="Cine Mexicano">Cine Mexicano</channel>
   <channel site="tvpassport.com" site_id="cinelatino-latin-america/33218" lang="en" xmltv_id="Cine Latino">Cinelatino Latin America</channel>
   <channel site="tvpassport.com" site_id="cinecanal/33272" lang="en" xmltv_id="Cinecanal">Cinecanal</channel>
@@ -180,7 +181,7 @@
   <channel site="tvpassport.com" site_id="claro-sports/32699" lang="en" xmltv_id="Claro Sports">Claro Sports</channel>
   <channel site="tvpassport.com" site_id="lifetime-latin-america/34307" lang="en" xmltv_id="">Lifetime Latin America</channel>
   <channel site="tvpassport.com" site_id="e-latin-america--andes/4883" lang="en" xmltv_id="E! Latin">E! Latin America - Andes</channel>
-  <channel site="tvpassport.com" site_id="fx-networks-latin-america--col/34343" lang="en" xmltv_id="FX">FX Networks Latin America - COL</channel>
+  <channel site="tvpassport.com" site_id="fx-networks-latin-america--col/34343" lang="en" xmltv_id="FX Lat">FX Networks Latin America - COL</channel>
   <channel site="tvpassport.com" site_id="hbo-family-panamericano--spanish/32933" lang="en" xmltv_id="HBO Family">HBO Family Panamericano - Spanish</channel>
   <channel site="tvpassport.com" site_id="hbo-plus-latin-pan-am/33342" lang="en" xmltv_id="HBO Plus">HBO Plus Latin Pan-Am</channel>
   <channel site="tvpassport.com" site_id="history-2-latin-america/34303" lang="en" xmltv_id="History 2">History 2 Latin America</channel>
